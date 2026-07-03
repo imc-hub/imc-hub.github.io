@@ -93,9 +93,8 @@ const featuredCourse = {
     "Master AI tools and build a freelance career from scratch. A practical, hands-on program that takes you from fundamentals to paid work — designed for students, graduates, career changers, and professionals ready to leverage AI for business.",
   features: [
     "7 modules: freelancing to project management",
-    "Weekend & weekday track options",
-    "Morning & evening timing choices",
-    "4-hour focused sessions",
+    "15 hours total — 3 hours per session",
+    "5-day course duration",
     "Instructor: Mohamed Talaat — AI & Business Strategist",
   ],
   color: "text-imc-red",
@@ -104,8 +103,8 @@ const featuredCourse = {
   cta: "Register Now",
   href: REGISTRATION_URL,
   external: true,
-  price: "2000 EGP",
-  image: "/AI for Business – From Zero to Freelance Ready.jpeg",
+  price: "4000 EGP",
+  image: "/ai_for_business.webp",
   imageAlt: "AI for Business – From Zero to Freelance Ready course poster",
   instructor: "Mohamed Talaat",
   instructorPosition: "AI & Business Strategist",
@@ -247,9 +246,9 @@ export function AcademyContent() {
                   <img
                     src={featuredCourse.image}
                     alt={featuredCourse.imageAlt}
-                    width={800}
-                    height={600}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    width={1200}
+                    height={800}
+                    className="h-full w-full object-cover transition-transform duration-500 ease-out hover:scale-[1.02] group-hover:scale-[1.02]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-r from-transparent to-dark-800/40 lg:bg-gradient-to-l" />
                 </div>
@@ -366,13 +365,23 @@ export function AcademyContent() {
                       ))}
                     </ul>
                     <div className="mt-6 border-t border-white/[0.06] pt-5">
-                      <a
-                        href={course.href}
-                        className={`inline-flex items-center gap-1.5 text-sm font-medium ${course.color} transition-all duration-200 hover:gap-2.5`}
-                      >
-                        {course.cta}
-                        <ArrowRight className="h-3.5 w-3.5" />
-                      </a>
+                      <div className="flex flex-col gap-3 sm:flex-row sm:items-start">
+                        <a
+                          href={course.href}
+                          className={`inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-white/[0.1] bg-transparent px-4 text-sm font-medium text-foreground transition-all duration-200 hover:bg-white/[0.06] hover:gap-2.5 sm:h-9`}
+                          aria-label="Get notified about new courses"
+                        >
+                          {course.cta}
+                          <ArrowRight className="h-3.5 w-3.5" />
+                        </a>
+                        <a
+                          href="/assessment"
+                          className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-imc-red px-4 text-sm font-semibold text-white transition-all duration-200 hover:bg-imc-red-dark glow-red sm:h-9"
+                          aria-label="Take the free business readiness assessment"
+                        >
+                          Free Assessment
+                        </a>
+                      </div>
                     </div>
                   </div>
                 );
@@ -455,80 +464,19 @@ export function AcademyContent() {
             </div>
           </div>
 
-          {/* Schedule & Timing */}
-          <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
-            {/* Track Options */}
-            <div className="reveal-left rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8">
-              <div className="flex items-center gap-3">
-                <CalendarDays className="h-5 w-5 text-imc-red" />
-                <h3 className="text-lg font-bold text-white">Track Options</h3>
-              </div>
-              <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div className="rounded-lg border border-white/[0.06] bg-dark-900/50 p-4">
-                  <p className="text-sm font-semibold text-white">
-                    Weekend Track
-                  </p>
-                  <div className="mt-3 flex flex-wrap gap-2">
-                    {["Saturday", "Monday", "Wednesday"].map((d) => (
-                      <span
-                        key={d}
-                        className="inline-flex items-center rounded-full bg-imc-red/10 px-2.5 py-1 text-xs font-medium text-imc-red ring-1 ring-imc-red/20"
-                      >
-                        {d}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-                <div className="rounded-lg border border-white/[0.06] bg-dark-900/50 p-4">
-                  <p className="text-sm font-semibold text-white">
-                    Weekday Track
-                  </p>
-                  <div className="mt-3 flex flex-wrap gap-2">
-                    {["Sunday", "Tuesday", "Thursday"].map((d) => (
-                      <span
-                        key={d}
-                        className="inline-flex items-center rounded-full bg-imc-gold/10 px-2.5 py-1 text-xs font-medium text-imc-gold ring-1 ring-imc-gold/20"
-                      >
-                        {d}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
+          {/* Course Statistics */}
+          <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div className="reveal-left rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
+              <div className="text-3xl font-bold text-imc-red">15 Hours</div>
+              <p className="mt-1 text-sm text-muted-foreground">Total</p>
             </div>
-
-            {/* Timing Options */}
-            <div className="reveal-right rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8">
-              <div className="flex items-center gap-3">
-                <Clock className="h-5 w-5 text-imc-red" />
-                <h3 className="text-lg font-bold text-white">Timing Options</h3>
-              </div>
-              <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div className="flex items-start gap-3 rounded-lg border border-white/[0.06] bg-dark-900/50 p-4">
-                  <Sun className="mt-0.5 h-5 w-5 shrink-0 text-imc-gold" />
-                  <div>
-                    <p className="text-sm font-semibold text-white">Morning</p>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      10:00 AM – 2:00 PM
-                    </p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3 rounded-lg border border-white/[0.06] bg-dark-900/50 p-4">
-                  <Moon className="mt-0.5 h-5 w-5 shrink-0 text-imc-red" />
-                  <div>
-                    <p className="text-sm font-semibold text-white">Evening</p>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      6:00 PM – 10:00 PM
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div className="mt-4 flex items-center gap-2 rounded-lg bg-imc-red/5 px-4 py-3">
-                <Clock className="h-4 w-4 shrink-0 text-imc-red" />
-                <p className="text-sm text-foreground">
-                  <strong>4 hours</strong> per session
-                </p>
-              </div>
+            <div className="reveal delay-100 rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
+              <div className="text-3xl font-bold text-imc-red">3 Hours</div>
+              <p className="mt-1 text-sm text-muted-foreground">Per Session</p>
+            </div>
+            <div className="reveal delay-200 rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
+              <div className="text-3xl font-bold text-imc-red">5 Days</div>
+              <p className="mt-1 text-sm text-muted-foreground">Total</p>
             </div>
           </div>
 
@@ -540,7 +488,7 @@ export function AcademyContent() {
               rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-imc-red px-8 text-sm font-semibold text-white transition-all hover:bg-imc-red-dark glow-red"
             >
-              Register Now — 2000 EGP
+              Register Now — 4000 EGP
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>
@@ -694,7 +642,7 @@ export function AcademyContent() {
               },
               {
                 q: "How much does the AI for Business course cost?",
-                a: "The AI for Business – From Zero to Freelance Ready program is 2000 EGP, covering the full training from fundamentals to freelance readiness.",
+                a: "The AI for Business – From Zero to Freelance Ready program is 4000 EGP, covering the full training from fundamentals to freelance readiness.",
               },
               {
                 q: "How do I get support?",

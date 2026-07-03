@@ -157,6 +157,24 @@ Cookie consent banner and preference center were implemented but caused page fre
 
 ## Session Notes
 
+### 2026-07-03 — AI for Business Course Update
+
+**What:** Updated the existing AI for Business course with new promotional poster (WebP format), updated pricing (2000→4000 EGP), and enhanced hover effects on the course banner.
+
+**Changes:**
+
+- `src/components/sections/featured-course.tsx` — Updated image source to `/ai_for_business.webp`, dimensions to 1200×800, added premium hover effect (`scale-[1.02]` with smooth transition), price updated to 4000 EGP, added course duration details (15 hours total, 3 hours per session, 5-day duration)
+- `src/app/academy/content.tsx` — Updated featuredCourse object with new image path, price 4000 EGP, added hover effect with `group` class, updated FAQ pricing answer, added course duration to features array
+- `src/components/sections/pricing.tsx` — Updated `priceNote` from "2000 EGP" to "4000 EGP"
+- `src/components/seo/structured-data.tsx` — Updated course workload from `PT10H` to `PT15H`, price from "2000" to "4000"
+
+**Asset Changes:**
+
+- Deleted: `public/AI for Business – From Zero to Freelance Ready.jpeg`
+- Added: `public/ai_for_business.webp` (new promotional poster in WebP format)
+
+**Build:** 17 routes prerendered, zero TypeScript errors, zero build errors
+
 ### 2026-06-27 — Academy-Focused Navigation & Assessment Removal
 
 **What:** Reoriented the site's primary navigation CTA from assessment to academy, removing the "Start Free Assessment" buttons from the hero and closing CTA sections.
@@ -586,5 +604,92 @@ Cookie consent banner and preference center were implemented but caused page fre
 - Business Readiness Track kept as "Additional Programs"
 - Free course language removed from pricing card and FAQ
 - All registration buttons: `target="_blank" rel="noopener noreferrer"`
+
+**Build:** 17 routes prerendered, zero TypeScript errors, zero build errors
+
+### 2026-07-03 — AI for Business Course Update (New Poster & Pricing)
+
+**What:** Updated the existing AI for Business course with new promotional poster (WebP format), updated pricing (2000→4000 EGP), and replaced outdated scheduling information with new course statistics.
+
+**Changes:**
+
+- `src/app/academy/content.tsx`:
+  - Updated `featuredCourse.features` array: removed weekend/weekday track and timing options, added instructor info
+  - Replaced "Schedule & Timing" section with new "Course Statistics" section showing 15 Hours Total, 3 Hours Per Session, 5 Days Total
+
+- `src/components/sections/featured-course.tsx`:
+  - Removed unused imports: `Clock`, `CalendarDays`, `Sun`, `Moon`
+  - Updated features list: removed "Weekend & weekday tracks available"
+  - Replaced "Quick info bar" with new "Course Statistics" cards (15 Hours, 3 Hours, 5 Days)
+
+**Removed scheduling info:**
+
+- Weekend Track (Saturday, Monday, Wednesday)
+- Weekday Track (Sunday, Tuesday, Thursday)
+- Timing Options (Morning 10:00 AM – 2:00 PM, Evening 6:00 PM – 10:00 PM)
+
+**New course statistics:**
+
+- Duration: 15 Hours Total
+- Session Duration: 3 Hours Per Session
+- Days: 5 Days Total
+
+**Price:** Updated to 4000 EGP (already reflected in pricing.tsx and structured-data.tsx)
+
+**Asset:** Image updated to `/ai_for_business.webp`
+
+**Build:** 17 routes prerendered, zero TypeScript errors, zero build errors
+
+### 2026-07-03 — Business Readiness Track Dual CTA Buttons
+
+**What:** Added a "Free Assessment" button to the Business Readiness Track course card on the Academy page, positioned to the right of the existing "Get Notified" button.
+
+**Changes:**
+
+- `src/app/academy/content.tsx` (lines 367-385):
+  - Replaced single CTA link with dual-button layout
+  - "Get Notified" button: outlined secondary style (transparent bg, text-foreground)
+  - "Free Assessment" button: solid red primary style (imc-red bg, white text)
+  - Layout: `flex flex-col gap-3 sm:flex-row sm:items-start` for responsive stacking
+  - Both buttons share equal height (`h-10 sm:h-9`) and consistent padding (`px-4`)
+  - Added `aria-label` for accessibility: "Get notified about new courses" and "Take the free business readiness assessment"
+
+**Design:**
+
+- Primary button remains the "Get Notified" link (secondary/outlined style)
+- New "Free Assessment" button styled as primary CTA with IMC red branding
+- Smooth transitions and hover effects consistent with existing components
+- Mobile-first: buttons stack vertically on small screens, side-by-side on tablet/desktop
+
+**Routing:**
+
+- "Free Assessment" links to internal `/assessment` route (existing Assessment page)
+- "Get Notified" links to `/contact` (existing behavior preserved)
+
+**Build:** 17 routes prerendered, zero TypeScript errors, zero build errors
+
+### 2026-07-03 — Hero Icon Animation Speed Increase (5x Faster)
+
+**What:** Fixed animation timing calculations in hero section icon animations to achieve proper 5x speedup.
+
+**Changes:** `src/components/sections/hero.tsx`
+
+**Animation durations updated:**
+
+- **Breathing animation** (🎯): 800ms → 160ms (scale pulse on target icon)
+- **Float animation** (⚡): 500ms → 100ms (vertical bobble on lightning icon)
+- **Rotation animation** (🚀): 1600ms → 320ms (spin on rocket icon)
+
+**Bug fix:** The original animation code had mismatched modulo/division values:
+
+- `breatheFrame % 800` divided by `80` (wrong ratio)
+- `floatFrame % 1000` divided by `80` (wrong ratio)
+- `rotateFrame % 200` divided by `200` (correct but wrong target duration)
+
+**Solution:** Corrected all frame calculations to match target durations:
+
+- `% 160 / 160` for 160ms cycle
+- `% 100 / 100` for 100ms cycle
+- `% 320 / 320` for 320ms cycle
 
 **Build:** 17 routes prerendered, zero TypeScript errors, zero build errors

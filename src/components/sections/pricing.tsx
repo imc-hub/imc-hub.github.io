@@ -11,7 +11,7 @@ const plans = [
     name: "Corporate & Business Training",
     tagline: "B2C & B2B Capability Building",
     price: "From",
-    priceNote: "2000 EGP",
+    priceNote: "4000 EGP",
     description:
       "Access career discovery and foundational skills training. Our flagship AI for Business — From Zero to Freelance Ready program, plus the Business Readiness Track.",
     features: [

@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Clock, CalendarDays, Sun, Moon } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
@@ -31,15 +31,15 @@ export function FeaturedCourseSection() {
           </p>
         </div>
 
-        <div className="reveal delay-300 mt-12 overflow-hidden rounded-2xl border border-white/[0.08] bg-dark-800/50 backdrop-blur-sm">
+        <div className="reveal delay-300 mt-12 overflow-hidden rounded-2xl border border-white/[0.08] bg-dark-800/50 backdrop-blur-sm group">
           <div className="grid grid-cols-1 lg:grid-cols-5">
             <div className="relative lg:col-span-2 overflow-hidden bg-dark-900/60">
               <img
-                src="/AI for Business – From Zero to Freelance Ready.jpeg"
+                src="/ai_for_business.webp"
                 alt="AI for Business – From Zero to Freelance Ready course poster"
-                width={800}
-                height={600}
-                className="h-full w-full object-cover"
+                width={1200}
+                height={800}
+                className="h-full w-full object-cover transition-transform duration-500 ease-out hover:scale-[1.02] group-hover:scale-[1.02]"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-transparent to-dark-800/40 lg:bg-gradient-to-l" />
             </div>
@@ -49,7 +49,7 @@ export function FeaturedCourseSection() {
                   Enrolling Now
                 </span>
                 <span className="inline-flex items-center rounded-full bg-imc-gold/10 px-2.5 py-0.5 text-xs font-semibold text-imc-gold ring-1 ring-imc-gold/20">
-                  2000 EGP
+                  4000 EGP
                 </span>
               </div>
               <h3 className="mt-4 text-2xl font-bold text-white sm:text-3xl">
@@ -74,9 +74,9 @@ export function FeaturedCourseSection() {
               <ul className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {[
                   "7 modules: freelancing to project management",
-                  "Weekend & weekday tracks available",
-                  "Morning & evening timing options",
-                  "4-hour focused sessions",
+                  "15 hours total — 3 hours per session",
+                  "5-day course duration",
+                  "Instructor: Mohamed Talaat — AI & Business Strategist",
                 ].map((f) => (
                   <li
                     key={f}
@@ -115,39 +115,19 @@ export function FeaturedCourseSection() {
           </div>
         </div>
 
-        {/* Quick info bar */}
-        <div className="reveal delay-400 mt-8 grid grid-cols-1 gap-4 sm:grid-cols-4">
-          <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-4 text-center">
-            <CalendarDays className="mx-auto h-5 w-5 text-imc-red" />
-            <p className="mt-2 text-sm font-semibold text-white">
-              Weekend Track
-            </p>
-            <p className="mt-1 text-xs text-muted-foreground">
-              Sat · Mon · Wed
-            </p>
+        {/* Course Statistics */}
+        <div className="reveal delay-400 mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
+            <div className="text-3xl font-bold text-imc-red">15 Hours</div>
+            <p className="mt-1 text-sm text-muted-foreground">Total</p>
           </div>
-          <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-4 text-center">
-            <CalendarDays className="mx-auto h-5 w-5 text-imc-gold" />
-            <p className="mt-2 text-sm font-semibold text-white">
-              Weekday Track
-            </p>
-            <p className="mt-1 text-xs text-muted-foreground">
-              Sun · Tue · Thu
-            </p>
+          <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
+            <div className="text-3xl font-bold text-imc-red">3 Hours</div>
+            <p className="mt-1 text-sm text-muted-foreground">Per Session</p>
           </div>
-          <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-4 text-center">
-            <Sun className="mx-auto h-5 w-5 text-imc-gold" />
-            <p className="mt-2 text-sm font-semibold text-white">Morning</p>
-            <p className="mt-1 text-xs text-muted-foreground">
-              10:00 AM – 2:00 PM
-            </p>
-          </div>
-          <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-4 text-center">
-            <Moon className="mx-auto h-5 w-5 text-imc-red" />
-            <p className="mt-2 text-sm font-semibold text-white">Evening</p>
-            <p className="mt-1 text-xs text-muted-foreground">
-              6:00 PM – 10:00 PM
-            </p>
+          <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
+            <div className="text-3xl font-bold text-imc-red">5 Days</div>
+            <p className="mt-1 text-sm text-muted-foreground">Total</p>
           </div>
         </div>
       </div>

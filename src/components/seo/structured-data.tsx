@@ -150,11 +150,11 @@ export function AcademyStructuredData() {
         hasCourseInstance: {
           "@type": "CourseInstance",
           courseMode: "online",
-          courseWorkload: "PT10H",
+          courseWorkload: "PT15H",
         },
         offers: {
           "@type": "Offer",
-          price: "2000",
+          price: "4000",
           priceCurrency: "EGP",
           availability: "https://schema.org/InStock",
         },

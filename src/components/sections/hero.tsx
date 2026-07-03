@@ -1,11 +1,75 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect } from "react";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { DownloadButton } from "@/components/pwa/download-button";
 
 export function HeroSection() {
   const sectionRef = useScrollReveal<HTMLElement>();
+
+  // Setup animations with prefers-reduced-motion detection
+  useEffect(() => {
+    const prefersReduced = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (prefersReduced) return;
+
+    // Get the icon spans by data attribute
+    const breatheIcon = document.querySelector(
+      '[data-icon="breathe"]',
+    ) as HTMLElement;
+    const floatIcon = document.querySelector(
+      '[data-icon="float"]',
+    ) as HTMLElement;
+    const rotateIcon = document.querySelector(
+      '[data-icon="rotate"]',
+    ) as HTMLElement;
+
+    if (!breatheIcon && !floatIcon && !rotateIcon) return;
+
+    let breatheFrame = 0;
+    let floatFrame = 0;
+    let rotateFrame = 0;
+
+    const animate = () => {
+      // Breathing animation (scale) - 160ms duration (5x faster than original 800ms)
+      if (breatheIcon) {
+        const t = (breatheFrame % 160) / 160;
+        const eased = t < 0.5 ? t * 2 : (1 - t) * 2;
+        const scale = 1 + 0.12 * Math.sin(Math.PI * eased);
+        breatheIcon.style.transform = `scale(${scale})`;
+        breatheFrame++;
+      }
+
+      // Float animation (vertical translate) - 100ms duration (5x faster than original 500ms)
+      if (floatIcon) {
+        const t = (floatFrame % 100) / 100;
+        const eased = t < 0.5 ? t * 2 : (1 - t) * 2;
+        const y = -4 * Math.sin(Math.PI * eased);
+        floatIcon.style.transform = `translateY(${y}px)`;
+        floatFrame++;
+      }
+
+      // Rotation animation - 320ms duration (5x faster than original 1600ms)
+      if (rotateIcon) {
+        const angle = ((rotateFrame % 320) / 320) * 360;
+        rotateIcon.style.transform = `rotate(${angle}deg)`;
+        rotateFrame++;
+      }
+
+      requestAnimationFrame(animate);
+    };
+
+    // Start animation after initial paint
+    requestAnimationFrame(animate);
+
+    return () => {
+      if (breatheIcon) breatheIcon.style.transform = "";
+      if (floatIcon) floatIcon.style.transform = "";
+      if (rotateIcon) rotateIcon.style.transform = "";
+    };
+  }, []);
 
   return (
     <section
@@ -52,47 +116,55 @@ export function HeroSection() {
 
         {/* Business Unit Cards */}
         <div className="mt-20 grid grid-cols-1 gap-4 sm:grid-cols-3 lg:mx-auto lg:max-w-4xl">
-          {[
-            {
-              label: "Corporate & Business Training",
-              desc: "B2C & B2B capability building",
-              href: "/academy",
-              gradient: "from-imc-red/10 to-transparent",
-              borderHover: "hover:border-imc-red/20",
-              icon: "\u{1F3AF}",
-            },
-            {
-              label: "Athletic Performance — OCTRI",
-              desc: "Mental toughness & physical endurance",
-              href: "https://www.octri-egypt.com/",
-              external: true,
-              gradient: "from-emerald-500/10 to-transparent",
-              borderHover: "hover:border-emerald-500/20",
-              icon: "⚡",
-            },
-            {
-              label: "Digital Solutions & Technology",
-              desc: "Gamified EdTech & learning platforms",
-              href: "/digital-solutions",
-              gradient: "from-imc-gold/10 to-transparent",
-              borderHover: "hover:border-imc-gold/20",
-              icon: "🚀",
-            },
-          ].map((item, i) => (
-            <Link
-              key={item.label}
-              href={item.href}
-              target={item.external ? "_blank" : undefined}
-              rel={item.external ? "noopener noreferrer" : undefined}
-              className={`reveal delay-${(i + 3) * 100} group rounded-xl border border-white/[0.06] bg-gradient-to-br ${item.gradient} p-5 text-center backdrop-blur-sm transition-all duration-300 hover-lift ${item.borderHover} block`}
-            >
-              <span className="text-2xl">{item.icon}</span>
-              <p className="mt-2 text-sm font-semibold text-foreground">
-                {item.label}
-              </p>
-              <p className="mt-1 text-xs text-muted-foreground">{item.desc}</p>
-            </Link>
-          ))}
+          <Link
+            key="corporate"
+            href="/academy"
+            className="reveal delay-300 group rounded-xl border border-white/[0.06] bg-gradient-to-br from-imc-red/10 to-transparent p-5 text-center backdrop-blur-sm transition-all duration-300 hover-lift hover:border-imc-red/20 block"
+          >
+            <span data-icon="breathe" className="text-2xl inline-block">
+              🎯
+            </span>
+            <p className="mt-2 text-sm font-semibold text-foreground">
+              Corporate & Business Training
+            </p>
+            <p className="mt-1 text-xs text-muted-foreground">
+              B2C & B2B capability building
+            </p>
+          </Link>
+
+          <Link
+            key="athletic"
+            href="https://www.octri-egypt.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="reveal delay-400 group rounded-xl border border-white/[0.06] bg-gradient-to-br from-emerald-500/10 to-transparent p-5 text-center backdrop-blur-sm transition-all duration-300 hover-lift hover:border-emerald-500/20 block"
+          >
+            <span data-icon="float" className="text-2xl inline-block">
+              ⚡
+            </span>
+            <p className="mt-2 text-sm font-semibold text-foreground">
+              Athletic Performance — OCTRI
+            </p>
+            <p className="mt-1 text-xs text-muted-foreground">
+              Mental toughness & physical endurance
+            </p>
+          </Link>
+
+          <Link
+            key="digital"
+            href="/digital-solutions"
+            className="reveal delay-500 group rounded-xl border border-white/[0.06] bg-gradient-to-br from-imc-gold/10 to-transparent p-5 text-center backdrop-blur-sm transition-all duration-300 hover-lift hover:border-imc-gold/20 block"
+          >
+            <span data-icon="rotate" className="text-2xl inline-block">
+              🚀
+            </span>
+            <p className="mt-2 text-sm font-semibold text-foreground">
+              Digital Solutions & Technology
+            </p>
+            <p className="mt-1 text-xs text-muted-foreground">
+              Gamified EdTech & learning platforms
+            </p>
+          </Link>
         </div>
 
         {/* Logo bar */}

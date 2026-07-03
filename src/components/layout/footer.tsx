@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const socialLinks = [
   {
-    href: "https://www.instagram.com/imc1hub",
+    href: "https://www.instagram.com/imc.hub.eg",
     label: "Follow IMC on Instagram",
     svg: (
       <svg
