@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 const socialLinks = [
   {
-    href: "https://www.instagram.com/imc1hub",
+    href: "https://www.instagram.com/imc.hub.eg",
     label: "Follow IMC on Instagram",
     svg: (
       <svg
