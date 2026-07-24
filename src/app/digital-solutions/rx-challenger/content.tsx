@@ -21,8 +21,14 @@ import {
   Star,
   Terminal,
   Globe,
+  BookOpen as BookOpenIcon,
+  HelpCircle,
+  Mail,
+  Shield,
+  Cookie,
 } from "lucide-react";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
+import Link from "next/link";
 
 const features = [
   {
@@ -744,9 +750,9 @@ export function RxChallengerPageContent() {
         </div>
       </section>
 
-      {/* CTA */}
+      {/* CTA & Support Resources */}
       <section
-        aria-label="Get started"
+        aria-label="Get started and support resources"
         className="bg-dark-950/70 py-16 sm:py-20"
       >
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
@@ -772,28 +778,106 @@ export function RxChallengerPageContent() {
                   Download Free
                 </a>
                 <a
-                  href="/contact"
+                  href="/digital-solutions/rx-challenger/contact"
                   className="inline-flex h-11 items-center justify-center rounded-lg border border-white/[0.1] px-6 text-sm font-medium text-foreground transition-all hover:bg-white/[0.06]"
                 >
-                  Contact Us
+                  Contact Support
                   <ArrowRight className="ml-1.5 h-4 w-4" />
                 </a>
               </div>
-              <p className="mt-6 text-sm text-muted-foreground/60">
-                <a
-                  href="/digital-solutions/rx-challenger/privacy"
-                  className="font-medium text-imc-gold/80 hover:text-imc-gold underline underline-offset-2 transition-colors"
-                >
-                  View Privacy Policy
-                </a>
-                {" — "}
-                <a
-                  href="/digital-solutions/rx-challenger/terms"
-                  className="font-medium text-imc-gold/80 hover:text-imc-gold underline underline-offset-2 transition-colors"
-                >
+            </div>
+          </div>
+
+          {/* Support & Legal Resources */}
+          <div className="mt-16">
+            <h3 className="text-lg font-semibold text-white mb-6">
+              Support & Resources
+            </h3>
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <Link
+                href="/digital-solutions/rx-challenger/about"
+                className="group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-gold/20 hover-lift"
+              >
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-imc-gold/8 ring-1 ring-white/[0.06] mb-3">
+                  <BookOpenIcon className="h-5 w-5 text-imc-gold" />
+                </div>
+                <p className="font-semibold text-white group-hover:text-imc-gold transition-colors">
+                  About Rx Challenger
+                </p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Mission, features, technology, and roadmap
+                </p>
+              </Link>
+              <Link
+                href="/digital-solutions/rx-challenger/faq"
+                className="group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-gold/20 hover-lift"
+              >
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-sky-500/8 ring-1 ring-white/[0.06] mb-3">
+                  <HelpCircle className="h-5 w-5 text-sky-400" />
+                </div>
+                <p className="font-semibold text-white group-hover:text-imc-gold transition-colors">
+                  FAQ
+                </p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Common questions about accounts, sync, platforms, and features
+                </p>
+              </Link>
+              <Link
+                href="/digital-solutions/rx-challenger/contact"
+                className="group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-gold/20 hover-lift"
+              >
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-500/8 ring-1 ring-white/[0.06] mb-3">
+                  <Mail className="h-5 w-5 text-emerald-400" />
+                </div>
+                <p className="font-semibold text-white group-hover:text-imc-gold transition-colors">
+                  Contact Support
+                </p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Bug reports, feature requests, and general inquiries
+                </p>
+              </Link>
+              <Link
+                href="/digital-solutions/rx-challenger/privacy"
+                className="group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-gold/20 hover-lift"
+              >
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-violet-500/8 ring-1 ring-white/[0.06] mb-3">
+                  <Shield className="h-5 w-5 text-violet-400" />
+                </div>
+                <p className="font-semibold text-white group-hover:text-imc-gold transition-colors">
+                  Privacy Policy
+                </p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Data collection, your rights, and Google Play compliance
+                </p>
+              </Link>
+              <Link
+                href="/digital-solutions/rx-challenger/terms"
+                className="group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-gold/20 hover-lift"
+              >
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-amber-500/8 ring-1 ring-white/[0.06] mb-3">
+                  <FileText className="h-5 w-5 text-amber-400" />
+                </div>
+                <p className="font-semibold text-white group-hover:text-imc-gold transition-colors">
                   Terms of Service
-                </a>
-              </p>
+                </p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Legal terms governing use of Rx Challenger
+                </p>
+              </Link>
+              <Link
+                href="/digital-solutions/rx-challenger/cookies"
+                className="group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-gold/20 hover-lift"
+              >
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-rose-500/8 ring-1 ring-white/[0.06] mb-3">
+                  <Cookie className="h-5 w-5 text-rose-400" />
+                </div>
+                <p className="font-semibold text-white group-hover:text-imc-gold transition-colors">
+                  Cookies Policy
+                </p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Browser storage, cookies, and your choices
+                </p>
+              </Link>
             </div>
           </div>
         </div>
