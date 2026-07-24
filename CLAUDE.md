@@ -668,28 +668,106 @@ Cookie consent banner and preference center were implemented but caused page fre
 
 **Build:** 17 routes prerendered, zero TypeScript errors, zero build errors
 
-### 2026-07-03 — Hero Icon Animation Speed Increase (5x Faster)
+### 2026-07-24 — Rx Challenger Privacy Policy Page (Google Play Compliant)
 
-**What:** Fixed animation timing calculations in hero section icon animations to achieve proper 5x speedup.
+**What:** Created a comprehensive Privacy Policy page for the Rx Challenger Android application at `/digital-solutions/rx-challenger/privacy`, suitable for Google Play Store submission.
 
-**Changes:** `src/components/sections/hero.tsx`
+**Files Created:**
 
-**Animation durations updated:**
+- `src/app/digital-solutions/rx-challenger/privacy/page.tsx` — Full Privacy Policy page
 
-- **Breathing animation** (🎯): 800ms → 160ms (scale pulse on target icon)
-- **Float animation** (⚡): 500ms → 100ms (vertical bobble on lightning icon)
-- **Rotation animation** (🚀): 1600ms → 320ms (spin on rocket icon)
+**Files Modified:**
 
-**Bug fix:** The original animation code had mismatched modulo/division values:
+- `src/app/sitemap.ts` — Added privacy policy URL to sitemap
 
-- `breatheFrame % 800` divided by `80` (wrong ratio)
-- `floatFrame % 1000` divided by `80` (wrong ratio)
-- `rotateFrame % 200` divided by `200` (correct but wrong target duration)
+**Policy Coverage (17 Sections):**
 
-**Solution:** Corrected all frame calculations to match target durations:
+1. Introduction & Scope
+2. Information We Collect (account, usage, device, cloud sync, explicit non-collection)
+3. Android Permissions Requested (6 permissions with justification)
+4. How Information Is Used (service delivery, personalization, analytics, security, communication)
+5. Legal Basis for Processing (GDPR Art. 6, LGPD Art. 7, POPIA S. 11)
+6. Data Sharing (Firebase, Google Play Services, subprocessors, legal, business transfers, no ad networks)
+7. Data Retention (specific periods per data type)
+8. Data Security (TLS 1.3, AES-256, scrypt, RBAC, scoped storage, CSP, incident response)
+9. User Rights (GDPR, CCPA, LGPD, POPIA — access, rectification, erasure, portability, objection, consent withdrawal)
+10. Account Deletion (email-based now, in-app planned v1.2)
+11. Children's Privacy (not directed to under 13/16)
+12. International Transfers (SCCs, EU-US DPF, UK Extension, Swiss-US DPF)
+13. Third-Party Services (Firebase, Play Services, React Native/Expo, std libs)
+14. Changes to Policy
+15. Contact Information (imc.hub.eg@gmail.com)
+16. Google Play Data Safety Form Alignment
 
-- `% 160 / 160` for 160ms cycle
-- `% 100 / 100` for 100ms cycle
-- `% 320 / 320` for 320ms cycle
+**Third-Party SDKs Documented:** Firebase Auth/Firestore/Crashlytics/Analytics, Google Play Services, React Native/Expo, Kotlin/Java std libs, OkHttp/Retrofit, Material Components, Gson/Kotlinx Serialization
 
-**Build:** 17 routes prerendered, zero TypeScript errors, zero build errors
+**Android Permissions Documented:** INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, FOREGROUND_SERVICE, FOREGROUND_SERVICE_DATA_SYNC, RECEIVE_BOOT_COMPLETED
+
+**NOT Requested:** CAMERA, MICROPHONE, LOCATION, CONTACTS, SMS, PHONE_STATE, BLUETOOTH, WRITE_EXTERNAL_STORAGE
+
+**Google Play Compliance Items to Address Before Publishing:**
+
+- In-app account deletion (currently email-only; v1.2 target Q3 2026)
+- Data Safety form must match Section 17 declarations
+- App-specific Terms of Service needed (separate from website ToS)
+
+**SEO/Accessibility:** Canonical URL, OG/Twitter cards, JSON-LD WebPage + BreadcrumbList, semantic HTML, proper heading hierarchy, WCAG contrast, responsive IMC dark theme
+
+**Build:** 19 routes prerendered, zero TypeScript errors, zero build errors
+
+### 2026-07-24 — Rx Challenger Terms of Service Page (Google Play Compliant)
+
+**What:** Created a comprehensive Terms of Service page for the Rx Challenger Android application at `/digital-solutions/rx-challenger/terms`, suitable for Google Play Store submission alongside the Privacy Policy.
+
+**Files Created:**
+
+- `src/app/digital-solutions/rx-challenger/terms/page.tsx` — Full Terms of Service page (21 sections)
+
+**Files Modified:**
+
+- `src/app/sitemap.ts` — Added Terms of Service URL to sitemap
+- `src/app/digital-solutions/rx-challenger/content.tsx` — Removed "View Privacy Policy" link from Hero CTA; updated CTA Terms link to new page
+- `src/app/digital-solutions/content.tsx` — Changed "Explore Solutions" button to scroll to `#flagship-product` section (added `id="flagship-product"` + `scroll-mt-20`)
+
+**Terms Coverage (21 Sections):**
+
+1. Acceptance of Terms
+2. Definitions
+3. Account Registration
+4. License Grant
+5. Acceptable Use
+6. Intellectual Property (IMC Content, Educational Content, User Content, User-Generated Data)
+7. License to Use the Application
+8. Educational Disclaimer (Rx Challenger is educational only, not clinical guidance)
+9. Availability of Services
+10. Updates and Changes to the Application
+11. Third-Party Services (Firebase, Google Play Services, GitHub, Vercel)
+12. Privacy & Data Processing (references Privacy Policy)
+13. Disclaimer of Warranties
+14. Limitation of Liability (free app, aggregate liability = $0)
+15. Indemnification
+16. Termination of Access (by user, by IMC, effect of termination)
+17. Governing Law (Egypt, EEA consumer protections, Delaware for US)
+18. Changes to the Terms
+19. Severability
+20. Waiver
+21. Contact Information (imc.hub.eg@gmail.com)
+
+**Key Legal Provisions:**
+
+- Free app with no in-app purchases/subscriptions — explicit fraud warning
+- Educational disclaimer: NOT a substitute for clinical judgment
+- Liability capped at $0 (free app)
+- Governing law: Egypt, with consumer protections for EEA/US users
+- Dispute resolution: negotiation → CRCICA arbitration in Cairo
+- Account deletion via Privacy Policy process
+
+**Navigation Updates:**
+
+- Rx Challenger Hero: Single "Download App" CTA (removed "View Privacy Policy" button)
+- Rx Challenger CTA: Terms link now points to `/digital-solutions/rx-challenger/terms`
+- Digital Solutions "Explore Solutions": Smooth-scrolls to Rx Challenger flagship section (`scroll-behavior: smooth` in globals.css, `scroll-mt-20` for sticky header offset)
+
+**SEO/Accessibility:** Canonical URL, OG/Twitter cards, JSON-LD WebPage + BreadcrumbList, semantic HTML, proper heading hierarchy, WCAG contrast, responsive IMC dark theme
+
+**Build:** 19 routes prerendered, zero TypeScript errors, zero build errors

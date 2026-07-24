@@ -149,7 +149,7 @@ export function RxChallengerPageContent() {
       {/* Hero Section */}
       <section
         aria-label="Rx Challenger — Product Hero"
-        className="relative overflow-hidden bg-dark-950/60 bg-grid py-20 sm:py-28"
+        className="relative overflow-hidden bg-dark-950/60 bg-grid py-20 sm:py-28 lg:py-32"
       >
         <div className="absolute inset-0">
           <div className="absolute top-0 right-0 w-[600px] h-[400px] bg-[radial-gradient(ellipse_at_center,_rgba(245,166,35,0.05)_0%,_transparent_70%)]" />
@@ -160,49 +160,55 @@ export function RxChallengerPageContent() {
             <div className="reveal inline-flex items-center gap-2 rounded-full border border-imc-gold/20 bg-imc-gold/5 px-4 py-1.5 backdrop-blur-sm">
               <span className="h-1.5 w-1.5 rounded-full bg-imc-gold animate-pulse-subtle" />
               <span className="text-xs font-semibold text-imc-gold tracking-wide">
-                IMC Digital Solutions
+                IMC Digital Solutions — Flagship Product
               </span>
             </div>
-            <div className="reveal delay-100 mt-4 flex flex-col items-center gap-4 sm:flex-row sm:gap-5">
-              <img
-                src="/rx-challenger/rx_325x325.png"
-                alt="Rx Challenger application logo"
-                className="h-14 w-14 shrink-0 rounded-xl ring-1 ring-white/[0.1] sm:h-16 sm:w-16"
-                width={325}
-                height={325}
-              />
-              <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Rx <span className="text-gradient-gold">Challenger</span>
-              </h1>
+            <div className="reveal delay-100 mt-6 flex flex-col items-center gap-6 sm:flex-row sm:gap-8">
+              <div className="relative shrink-0">
+                <div className="absolute -inset-4 rounded-2xl bg-gradient-to-br from-imc-gold/10 via-transparent to-imc-teal/10 blur-2xl opacity-50" />
+                <img
+                  src="/rx-challenger/rx_325x325.png"
+                  alt="Rx Challenger application logo"
+                  className="relative h-20 w-20 shrink-0 rounded-2xl ring-2 ring-white/[0.1] sm:h-24 sm:w-24 lg:h-28 lg:w-28"
+                  width={325}
+                  height={325}
+                />
+              </div>
+              <div className="text-center sm:text-left">
+                <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl leading-tight">
+                  Rx <span className="text-gradient-gold">Challenger</span>
+                </h1>
+                <p className="mt-3 text-lg font-medium text-imc-gold/80 sm:text-xl">
+                  Master Prescription Deciphering with Ease!
+                </p>
+                <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg max-w-xl mx-auto sm:mx-0">
+                  The flagship gamified application from IMC Digital Solutions —
+                  built for pharmacy graduates and professionals to master
+                  prescription reading through real-world, anonymized patient
+                  scenarios.
+                </p>
+              </div>
             </div>
-            <p className="reveal delay-200 mt-3 text-lg font-medium text-imc-gold/80 sm:text-xl">
-              Master Prescription Deciphering with Ease!
-            </p>
-            <p className="reveal delay-200 mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-              A gamified mobile application for pharmacy graduates and
-              professionals seeking to master prescription reading through
-              real-world, anonymized patient scenarios.
-            </p>
-            <div className="reveal delay-300 mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <div className="reveal delay-300 mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
                 href="https://play.google.com/store/apps/details?id=com.pharmacycafe.goodrx&hl=en"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-imc-gold px-6 text-sm font-semibold text-dark-950 transition-all hover:bg-imc-gold/90 glow-gold"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-imc-gold px-8 text-sm font-semibold text-dark-950 transition-all hover:bg-imc-gold/90 glow-gold"
               >
                 <Download className="h-4 w-4" />
                 Download Free
               </a>
               <a
-                href="#features"
-                className="inline-flex h-12 items-center justify-center rounded-lg border border-white/[0.1] px-6 text-sm font-medium text-foreground transition-all hover:bg-white/[0.06]"
+                href="#flagship-product"
+                className="inline-flex h-12 items-center justify-center rounded-lg border border-white/[0.1] px-8 text-sm font-medium text-foreground transition-all hover:bg-white/[0.06]"
               >
-                Explore Features
+                Explore Flagship Product
                 <ArrowRight className="ml-1.5 h-4 w-4" />
               </a>
             </div>
-            <div className="reveal delay-400 mt-6 flex flex-col items-center gap-4">
-              <div className="flex items-center justify-center gap-4">
+            <div className="reveal delay-400 mt-8 flex flex-col items-center gap-4">
+              <div className="flex items-center justify-center gap-4 flex-wrap">
                 <a
                   href="https://play.google.com/store/apps/details?id=com.pharmacycafe.goodrx&hl=en"
                   target="_blank"
@@ -234,7 +240,7 @@ export function RxChallengerPageContent() {
                   />
                 </a>
               </div>
-              <div className="flex items-center justify-center gap-4">
+              <div className="flex items-center justify-center gap-4 flex-wrap">
                 <a
                   href="https://github.com/rxchallenger/RxChallenger/raw/refs/heads/main/builds/linux/rxchallenger.x86_64"
                   target="_blank"
@@ -272,8 +278,9 @@ export function RxChallengerPageContent() {
         <div className="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-dark-950/40 to-transparent" />
       </section>
 
-      {/* Product Overview */}
+      {/* Product Overview — Flagship Product */}
       <section
+        id="flagship-product"
         aria-label="Product overview"
         className="bg-dark-900/70 py-20 sm:py-28"
       >
@@ -772,6 +779,21 @@ export function RxChallengerPageContent() {
                   <ArrowRight className="ml-1.5 h-4 w-4" />
                 </a>
               </div>
+              <p className="mt-6 text-sm text-muted-foreground/60">
+                <a
+                  href="/digital-solutions/rx-challenger/privacy"
+                  className="font-medium text-imc-gold/80 hover:text-imc-gold underline underline-offset-2 transition-colors"
+                >
+                  View Privacy Policy
+                </a>
+                {" — "}
+                <a
+                  href="/digital-solutions/rx-challenger/terms"
+                  className="font-medium text-imc-gold/80 hover:text-imc-gold underline underline-offset-2 transition-colors"
+                >
+                  Terms of Service
+                </a>
+              </p>
             </div>
           </div>
         </div>

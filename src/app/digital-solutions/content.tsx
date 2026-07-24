@@ -143,7 +143,7 @@ export function DigitalSolutionsContent() {
             </p>
             <div className="reveal delay-300 mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
-                href="#offerings"
+                href="#flagship-product"
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-imc-gold px-6 text-sm font-semibold text-dark-950 transition-all hover:bg-imc-gold/90 glow-gold"
               >
                 <MonitorSmartphone className="h-4 w-4" />
@@ -164,8 +164,9 @@ export function DigitalSolutionsContent() {
 
       {/* Flagship Product: Rx Challenger */}
       <section
+        id="flagship-product"
         aria-label="Flagship product — Rx Challenger"
-        className="bg-dark-900/70 py-20 sm:py-28"
+        className="scroll-mt-20 bg-dark-900/70 py-20 sm:py-28"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
