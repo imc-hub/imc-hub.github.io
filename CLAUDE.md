@@ -56,8 +56,15 @@ src/lib/
 └── cookie-consent.ts       # (unused — kept for reference)
 
 scripts/                    # postbuild.mjs, serve.mjs
-public/                     # favicon.ico, favicon-16/32.png, og-image.png, imc.jpeg, manifest.json, sw.js, icons/, google62c9fc6ba2ba8b2e.html
+public/                     # favicon.ico, favicon-16/32.png, og-image.png, imc.jpeg, manifest.json, sw.js, icons/, google62c9fc6ba2ba8b2e.html, imc-logo-animation.mp4
 ```
+
+**Homepage Hero Section** (`src/components/sections/hero.tsx`):
+
+- Badge + Headline + Subheadline + CTA (Download App)
+- 3 Business Unit Cards (Corporate Training, OCTRI Athletic Performance, Digital Solutions)
+- **IMC Logo Animation Video** (`/imc-logo-animation.mp4`) — autoplays, loops, muted, no controls
+- Partner Logo Bar ("Trusted by forward-thinking organizations")
 
 ## Key Architecture Rules
 
@@ -67,6 +74,7 @@ public/                     # favicon.ico, favicon-16/32.png, og-image.png, imc.
 - **Client components can't export `metadata`** — use sibling `layout.tsx` wrapper
 - **basePath** — none for `.github.io` repos; `/repo-name` for project repos
 - **CSS theme vars:** `--color-imc-navy: #0b1d3a`, `--color-imc-teal: #00b4d8`, `--color-imc-gold: #f5a623`
+- **Video integration:** Use plain `<video>` tags with `autoplay`, `loop`, `muted`, `playsInline`, `aria-hidden="true"`; place in `public/`; reference as `/filename.mp4`
 
 ## Navigation
 
@@ -163,15 +171,16 @@ const RX_CHALLENGER_EMAILJS_TEMPLATE_ID = "template_rxchallenger"; // sends to R
 
 ## Key URLs
 
-| Asset       | Path                                                                     |
-| ----------- | ------------------------------------------------------------------------ |
-| Favicon ICO | `/favicon.ico`                                                           |
-| Favicon PNG | `/favicon-16x16.png`, `/favicon-32x32.png`                               |
-| OG Image    | `https://imc-hub.github.io/og-image.png`                                 |
-| Logo        | `/imc.jpeg`                                                              |
-| PWA Icons   | `/icons/icon-192.png`, `/icons/icon-512.png`, `/icons/icon-maskable.png` |
-| Apple Touch | `/icons/apple-touch-icon.png`                                            |
-| GSC Verify  | `/google62c9fc6ba2ba8b2e.html`                                           |
+| Asset                | Path                                                                     |
+| -------------------- | ------------------------------------------------------------------------ |
+| Favicon ICO          | `/favicon.ico`                                                           |
+| Favicon PNG          | `/favicon-16x16.png`, `/favicon-32x32.png`                               |
+| OG Image             | `https://imc-hub.github.io/og-image.png`                                 |
+| Logo                 | `/imc.jpeg`                                                              |
+| PWA Icons            | `/icons/icon-192.png`, `/icons/icon-512.png`, `/icons/icon-maskable.png` |
+| Apple Touch          | `/icons/apple-touch-icon.png`                                            |
+| GSC Verify           | `/google62c9fc6ba2ba8b2e.html`                                           |
+| Logo Animation Video | `/imc-logo-animation.mp4`                                                |
 
 ## Cookie Consent (Removed)
 

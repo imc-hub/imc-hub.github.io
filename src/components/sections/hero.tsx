@@ -167,8 +167,24 @@ export function HeroSection() {
           </Link>
         </div>
 
+        {/* Logo Animation Video */}
+        <div className="reveal delay-600 mt-16 text-center">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            aria-hidden="true"
+            className="mx-auto max-w-xs sm:max-w-md lg:max-w-lg h-auto rounded-xl border border-white/[0.06] bg-gradient-to-br from-imc-red/10 to-transparent backdrop-blur-sm object-cover"
+            preload="metadata"
+            poster="/og-image.png"
+          >
+            <source src="/imc-logo-animation.mp4" type="video/mp4" />
+          </video>
+        </div>
+
         {/* Logo bar */}
-        <div className="reveal delay-600 mt-20 text-center">
+        <div className="reveal delay-700 mt-16 text-center">
           <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground/40">
             Trusted by forward-thinking organizations
           </p>
