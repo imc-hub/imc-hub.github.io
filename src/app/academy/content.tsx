@@ -84,7 +84,7 @@ const highlights = [
 
 const featuredCourse = {
   icon: BrainCircuit,
-  name: "AI for Business",
+  name: "AI for Freelance",
   subtitle: "From Zero to Freelance Ready",
   tagline: "AI & Business Strategist-Led Training",
   status: "Enrolling Now",
@@ -103,9 +103,9 @@ const featuredCourse = {
   cta: "Register Now",
   href: REGISTRATION_URL,
   external: true,
-  price: "4000 EGP",
-  image: "/ai_for_business.webp",
-  imageAlt: "AI for Business – From Zero to Freelance Ready course poster",
+  price: "8000 EGP",
+  image: "/ai_for_freelance.webp",
+  imageAlt: "AI for Freelance – From Zero to Freelance Ready course poster",
   instructor: "Mohamed Talaat",
   instructorPosition: "AI & Business Strategist",
 };
@@ -190,7 +190,7 @@ export function AcademyContent() {
             <p className="reveal delay-200 mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
               Our primary program:{" "}
               <strong className="text-foreground">
-                AI for Business – From Zero to Freelance Ready
+                AI for Freelance – From Zero to Freelance Ready
               </strong>{" "}
               — plus the Business Readiness Track for corporate preparation.
             </p>
@@ -394,7 +394,7 @@ export function AcademyContent() {
       {/* Course Roadmap */}
       <section
         id="roadmap"
-        aria-label="AI for Business course roadmap"
+        aria-label="AI for Freelance course roadmap"
         className="scroll-mt-20 bg-dark-950/70 py-20 sm:py-28"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -488,7 +488,7 @@ export function AcademyContent() {
               rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-imc-red px-8 text-sm font-semibold text-white transition-all hover:bg-imc-red-dark glow-red"
             >
-              Register Now — 4000 EGP
+              Register Now — 8000 EGP
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>
@@ -630,26 +630,26 @@ export function AcademyContent() {
             {[
               {
                 q: "What is IMC Academy?",
-                a: "IMC Academy is our Corporate & Business Training hub — home to our flagship program AI for Business – From Zero to Freelance Ready, plus the Business Readiness Track for corporate preparation.",
+                a: "IMC Academy is our Corporate & Business Training hub — home to our flagship program AI for Freelance – From Zero to Freelance Ready, plus the Business Readiness Track for corporate preparation.",
               },
               {
                 q: "What courses are available?",
-                a: "Our flagship program AI for Business – From Zero to Freelance Ready is currently enrolling. The Business Readiness Track is also available for corporate preparation.",
+                a: "Our flagship program AI for Freelance – From Zero to Freelance Ready is currently enrolling. The Business Readiness Track is also available for corporate preparation.",
               },
               {
                 q: "How are IMC Academy courses delivered?",
                 a: "All courses are delivered online through our platform. Self-paced learning tracks are accessible on any device.",
               },
               {
-                q: "How much does the AI for Business course cost?",
-                a: "The AI for Business – From Zero to Freelance Ready program is 4000 EGP, covering the full training from fundamentals to freelance readiness.",
+                q: "How much does the AI for Freelance course cost?",
+                a: "The AI for Freelance – From Zero to Freelance Ready program is 8000 EGP, covering the full training from fundamentals to freelance readiness.",
               },
               {
                 q: "How do I get support?",
-                a: "For general inquiries, reach out via the Contact Us page or email imc.hub.eg@gmail.com.",
+                a: "For general inquiries, reach out via the Contact Us page or email training.advisor@imc-hub.com.",
               },
               {
-                q: "Who is the AI for Business course for?",
+                q: "Who is the AI for Freelance course for?",
                 a: "The course is designed for students, graduates, career changers, freelancers, and professionals interested in leveraging AI for business and building a freelance career.",
               },
             ].map((item, i) => (

@@ -4,7 +4,7 @@
 
 For questions, issues, or feedback about the IMC Hub website or any of our business units:
 
-**Email:** [imc.hub.eg@gmail.com](mailto:imc.hub.eg@gmail.com)
+**Email:** [training.advisor@imc-hub.com](mailto:training.advisor@imc-hub.com)
 
 **Website:** [https://imc-hub.github.io/](https://imc-hub.github.io/)
 
@@ -43,4 +43,4 @@ Visit our [FAQ page](https://imc-hub.github.io/faq) for common questions about I
 
 For corporate training partnerships, consulting engagements, or investment inquiries:
 
-**Email:** [imc.hub.eg@gmail.com](mailto:imc.hub.eg@gmail.com)
+**Email:** [training.advisor@imc-hub.com](mailto:training.advisor@imc-hub.com)

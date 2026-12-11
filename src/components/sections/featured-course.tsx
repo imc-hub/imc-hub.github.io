@@ -23,7 +23,7 @@ export function FeaturedCourseSection() {
           </p>
           <h2 className="reveal delay-100 mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Our flagship:{" "}
-            <span className="text-gradient-red">AI for Business</span>
+            <span className="text-gradient-red">AI for Freelance</span>
           </h2>
           <p className="reveal delay-200 mt-4 text-base leading-relaxed text-muted-foreground">
             IMC&apos;s primary active training program — from zero to freelance
@@ -35,10 +35,10 @@ export function FeaturedCourseSection() {
           <div className="grid grid-cols-1 lg:grid-cols-5">
             <div className="relative lg:col-span-2 overflow-hidden bg-dark-900/60">
               <img
-                src="/ai_for_business.webp"
-                alt="AI for Business – From Zero to Freelance Ready course poster"
-                width={1200}
-                height={800}
+                src="/ai_for_freelance.webp"
+                alt="AI for Freelance – From Zero to Freelance Ready course poster"
+                width={1600}
+                height={1600}
                 className="h-full w-full object-cover transition-transform duration-500 ease-out hover:scale-[1.02] group-hover:scale-[1.02]"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-transparent to-dark-800/40 lg:bg-gradient-to-l" />
@@ -49,11 +49,11 @@ export function FeaturedCourseSection() {
                   Enrolling Now
                 </span>
                 <span className="inline-flex items-center rounded-full bg-imc-gold/10 px-2.5 py-0.5 text-xs font-semibold text-imc-gold ring-1 ring-imc-gold/20">
-                  4000 EGP
+                  8000 EGP
                 </span>
               </div>
               <h3 className="mt-4 text-2xl font-bold text-white sm:text-3xl">
-                AI for Business
+                AI for Freelance
               </h3>
               <p className="mt-1 text-sm font-medium text-imc-red">
                 From Zero to Freelance Ready

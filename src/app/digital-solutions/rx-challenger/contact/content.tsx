@@ -35,15 +35,15 @@ const contactMethods = [
     icon: Building2,
     title: "Business Inquiries",
     description: "Partnerships, corporate licensing, institutional queries",
-    detail: "imc.hub.eg@gmail.com",
-    action: "mailto:imc.hub.eg@gmail.com",
+    detail: "training.advisor@imc-hub.com",
+    action: "mailto:training.advisor@imc-hub.com",
   },
   {
     icon: Mail,
     title: "Privacy & Legal",
     description: "Data rights requests, privacy concerns, legal matters",
-    detail: "imc.hub.eg@gmail.com",
-    action: "mailto:imc.hub.eg@gmail.com",
+    detail: "training.advisor@imc-hub.com",
+    action: "mailto:training.advisor@imc-hub.com",
   },
   {
     icon: MapPin,
@@ -73,17 +73,17 @@ const supportFaqs = [
   {
     question: "Can I use Rx Challenger for my pharmacy training program?",
     answer:
-      "Yes. Rx Challenger is free for individual and institutional use. Pharmacy schools, preceptor programs, and hospital pharmacies can use it without licensing fees. We're developing an instructor dashboard (v1.3+) for assigning cases and monitoring trainee progress. For institutional deployments, contact imc.hub.eg@gmail.com to discuss volume support and customization options.",
+      "Yes. Rx Challenger is free for individual and institutional use. Pharmacy schools, preceptor programs, and hospital pharmacies can use it without licensing fees. We're developing an instructor dashboard (v1.3+) for assigning cases and monitoring trainee progress. For institutional deployments, contact training.advisor@imc-hub.com to discuss volume support and customization options.",
   },
   {
     question: "I'm a researcher — can I access anonymized usage data?",
     answer:
-      "We support pharmacy education research. If you're conducting IRB-approved research on digital learning tools, prescription reading competency, or gamified education, contact imc.hub.eg@gmail.com with your study protocol. We can provide aggregated, fully anonymized datasets under a data use agreement. Individual user data is never shared without explicit, informed consent.",
+      "We support pharmacy education research. If you're conducting IRB-approved research on digital learning tools, prescription reading competency, or gamified education, contact training.advisor@imc-hub.com with your study protocol. We can provide aggregated, fully anonymized datasets under a data use agreement. Individual user data is never shared without explicit, informed consent.",
   },
   {
     question: "How do I request account deletion or data export?",
     answer:
-      "Email imc.hub.eg@gmail.com with 'Privacy Request — Rx Challenger' in the subject. Include your account email. We verify identity via confirmation link, then process within 30 days (GDPR) / 45 days (CCPA) / 15 days (LGPD). Data export is provided as JSON. In-app self-service deletion is planned for v1.2 (Q3 2026).",
+      "Email training.advisor@imc-hub.com with 'Privacy Request — Rx Challenger' in the subject. Include your account email. We verify identity via confirmation link, then process within 30 days (GDPR) / 45 days (CCPA) / 15 days (LGPD). Data export is provided as JSON. In-app self-service deletion is planned for v1.2 (Q3 2026).",
   },
 ];
 

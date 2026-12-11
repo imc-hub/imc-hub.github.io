@@ -28,6 +28,7 @@ We operate across three business units, each addressing a distinct dimension of 
 Career readiness programs designed to prepare professionals for the modern workforce. Our curriculum covers data analysis, AI tools, professional development, and real-world project execution. We partner with organizations to deliver customized training that transforms talent pipelines and drives measurable business outcomes.
 
 **Key offerings:**
+
 - Career readiness & workplace preparation
 - Data analysis & AI literacy
 - Professional development workshops
@@ -39,6 +40,7 @@ Career readiness programs designed to prepare professionals for the modern workf
 Performance coaching for endurance athletes and executives alike. Our OCTRI program focuses on triathlon training, mental toughness, and physical endurance — building the resilience and discipline that translates from sport to the boardroom.
 
 **Key offerings:**
+
 - Triathlon & endurance coaching
 - Mental toughness development
 - Physical performance optimization
@@ -49,6 +51,7 @@ Performance coaching for endurance athletes and executives alike. Our OCTRI prog
 Gamified EdTech platforms and mobile applications that make learning engaging, measurable, and scalable. We build technology-enabled learning systems that serve individual learners and enterprise clients alike.
 
 **Key offerings:**
+
 - Gamified learning platforms
 - Mobile education applications
 - Organizational development systems
@@ -75,20 +78,20 @@ Gamified EdTech platforms and mobile applications that make learning engaging, m
 
 ## Technology Stack
 
-| Layer | Technology |
-|-------|------------|
-| Framework | [Next.js 16](https://nextjs.org) (App Router) |
-| Language | [TypeScript 5](https://www.typescriptlang.org) |
-| UI Library | [React 19](https://react.dev) |
-| Styling | [Tailwind CSS 4](https://tailwindcss.com) |
-| UI Components | [shadcn/ui](https://ui.shadcn.com) (base-nova style) |
-| Headless UI | [@base-ui/react](https://base-ui.com) |
-| Icons | [Lucide React](https://lucide.dev) |
-| Email | [EmailJS](https://www.emailjs.com) |
-| Fonts | Inter (Google Fonts) |
-| Build Output | Static HTML/CSS/JS export |
-| Deployment | [GitHub Pages](https://pages.github.com) via GitHub Actions |
-| PWA | [Workbox](https://developer.chrome.com/docs/workbox) 7.3.0 |
+| Layer         | Technology                                                  |
+| ------------- | ----------------------------------------------------------- |
+| Framework     | [Next.js 16](https://nextjs.org) (App Router)               |
+| Language      | [TypeScript 5](https://www.typescriptlang.org)              |
+| UI Library    | [React 19](https://react.dev)                               |
+| Styling       | [Tailwind CSS 4](https://tailwindcss.com)                   |
+| UI Components | [shadcn/ui](https://ui.shadcn.com) (base-nova style)        |
+| Headless UI   | [@base-ui/react](https://base-ui.com)                       |
+| Icons         | [Lucide React](https://lucide.dev)                          |
+| Email         | [EmailJS](https://www.emailjs.com)                          |
+| Fonts         | Inter (Google Fonts)                                        |
+| Build Output  | Static HTML/CSS/JS export                                   |
+| Deployment    | [GitHub Pages](https://pages.github.com) via GitHub Actions |
+| PWA           | [Workbox](https://developer.chrome.com/docs/workbox) 7.3.0  |
 
 ---
 
@@ -217,27 +220,27 @@ Ensure GitHub Pages source is set to **"GitHub Actions"** in the repository Sett
 
 ## SEO Features
 
-| Feature | Status | Description |
-|---------|--------|-------------|
-| Unique page titles | ✅ | 50–60 characters, per-page |
-| Meta descriptions | ✅ | 150–160 characters, per-page |
-| Canonical URLs | ✅ | On all server-rendered pages |
-| Open Graph tags | ✅ | title, description, url, type, image |
-| Twitter Cards | ✅ | `summary_large_image` format |
-| XML sitemap | ✅ | Auto-generated with priorities & changefreq |
-| robots.txt | ✅ | With sitemap reference and host directive |
-| JSON-LD Organization | ✅ | Global, with logo and contact points |
-| JSON-LD WebSite | ✅ | With SearchAction and AssessAction |
-| JSON-LD WebPage | ✅ | Per-page with BreadcrumbList |
-| JSON-LD FAQPage | ✅ | Academy, Digital Solutions, Contact, FAQ pages |
-| JSON-LD Course | ✅ | Rx Challenger course schema |
-| JSON-LD Product | ✅ | Rx Challenger with reviews and rating |
-| JSON-LD Quiz | ✅ | Career readiness assessment |
-| Semantic HTML | ✅ | `<nav>`, `<main>`, one `<h1>` per page |
-| Image optimization | ✅ | Alt text, width, and height attributes |
-| Favicon | ✅ | ICO + 16×16 + 32×32 PNG |
-| OG Image | ✅ | 1200×630 social preview image |
-| PWA | ✅ | Installable, offline-capable |
+| Feature              | Status | Description                                    |
+| -------------------- | ------ | ---------------------------------------------- |
+| Unique page titles   | ✅     | 50–60 characters, per-page                     |
+| Meta descriptions    | ✅     | 150–160 characters, per-page                   |
+| Canonical URLs       | ✅     | On all server-rendered pages                   |
+| Open Graph tags      | ✅     | title, description, url, type, image           |
+| Twitter Cards        | ✅     | `summary_large_image` format                   |
+| XML sitemap          | ✅     | Auto-generated with priorities & changefreq    |
+| robots.txt           | ✅     | With sitemap reference and host directive      |
+| JSON-LD Organization | ✅     | Global, with logo and contact points           |
+| JSON-LD WebSite      | ✅     | With SearchAction and AssessAction             |
+| JSON-LD WebPage      | ✅     | Per-page with BreadcrumbList                   |
+| JSON-LD FAQPage      | ✅     | Academy, Digital Solutions, Contact, FAQ pages |
+| JSON-LD Course       | ✅     | Rx Challenger course schema                    |
+| JSON-LD Product      | ✅     | Rx Challenger with reviews and rating          |
+| JSON-LD Quiz         | ✅     | Career readiness assessment                    |
+| Semantic HTML        | ✅     | `<nav>`, `<main>`, one `<h1>` per page         |
+| Image optimization   | ✅     | Alt text, width, and height attributes         |
+| Favicon              | ✅     | ICO + 16×16 + 32×32 PNG                        |
+| OG Image             | ✅     | 1200×630 social preview image                  |
+| PWA                  | ✅     | Installable, offline-capable                   |
 
 ---
 
@@ -249,7 +252,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 ## Contact
 
-**Email:** [imc.hub.eg@gmail.com](mailto:imc.hub.eg@gmail.com)
+**Email:** [training.advisor@imc-hub.com](mailto:training.advisor@imc-hub.com)
 
 **Website:** [https://imc-hub.github.io/](https://imc-hub.github.io/)
 

@@ -4,7 +4,7 @@
 
 If you discover a security vulnerability in the IMC Hub website, please report it responsibly:
 
-1. **Email** us at [imc.hub.eg@gmail.com](mailto:imc.hub.eg@gmail.com) with the subject line "Security Vulnerability Report"
+1. **Email** us at [training.advisor@imc-hub.com](mailto:training.advisor@imc-hub.com) with the subject line "Security Vulnerability Report"
 2. Include a detailed description of the vulnerability and steps to reproduce
 3. Allow reasonable time for a response before public disclosure
 

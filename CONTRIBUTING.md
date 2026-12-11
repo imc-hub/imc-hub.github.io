@@ -53,6 +53,7 @@ This project adheres to our [Code of Conduct](CODE_OF_CONDUCT.md). By participat
 ### SEO Requirements
 
 Every page must include:
+
 - Unique `<title>` (50–60 characters)
 - Unique `<meta name="description">` (150–160 characters)
 - Canonical URL
@@ -87,4 +88,4 @@ Every page must include:
 
 ## Questions?
 
-Reach out to us at [imc.hub.eg@gmail.com](mailto:imc.hub.eg@gmail.com).
+Reach out to us at [training.advisor@imc-hub.com](mailto:training.advisor@imc-hub.com).

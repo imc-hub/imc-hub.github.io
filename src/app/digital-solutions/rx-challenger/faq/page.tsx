@@ -52,7 +52,7 @@ const faqItems = [
   {
     question: "How can I contact support?",
     answer:
-      "For support, bug reports, or feature requests, email RxChallenger.app@gmail.com. For general business inquiries about IMC (partnerships, corporate training, etc.), email imc.hub.eg@gmail.com. We typically respond within 2 business days. You can also use the Contact page at /digital-solutions/rx-challenger/contact for a structured form.",
+      "For support, bug reports, or feature requests, email RxChallenger.app@gmail.com. For general business inquiries about IMC (partnerships, corporate training, etc.), email training.advisor@imc-hub.com. We typically respond within 2 business days. You can also use the Contact page at /digital-solutions/rx-challenger/contact for a structured form.",
   },
   {
     question: "Where can I read the Privacy Policy?",
@@ -67,7 +67,7 @@ const faqItems = [
   {
     question: "How do I request account deletion?",
     answer:
-      "Currently, account deletion is processed via email request to imc.hub.eg@gmail.com with the subject line 'Account Deletion Request — Rx Challenger'. Include the email address associated with your account. We verify your identity via confirmation email, then permanently delete your Firebase Auth account, all Firestore documents (profile, progress, gamification data) within 30 days, and disassociate Crashlytics logs within 90 days. An in-app self-service account deletion feature is planned for v1.2 (target Q3 2026). Note: Deleting your Rx Challenger account does not delete your Google Account if you used Google Sign-In.",
+      "Currently, account deletion is processed via email request to training.advisor@imc-hub.com with the subject line 'Account Deletion Request — Rx Challenger'. Include the email address associated with your account. We verify your identity via confirmation email, then permanently delete your Firebase Auth account, all Firestore documents (profile, progress, gamification data) within 30 days, and disassociate Crashlytics logs within 90 days. An in-app self-service account deletion feature is planned for v1.2 (target Q3 2026). Note: Deleting your Rx Challenger account does not delete your Google Account if you used Google Sign-In.",
   },
   {
     question: "What permissions does the Android application require?",

@@ -158,7 +158,7 @@ const sections = [
     title: "13. Contact Information",
     content: [
       "For questions about these Terms, please contact us:",
-      "Email: imc.hub.eg@gmail.com",
+      "Email: training.advisor@imc-hub.com",
       "Mailing Address: IMC Inc., Attn: Legal Department, Giza, CA, Egypt",
     ],
   },

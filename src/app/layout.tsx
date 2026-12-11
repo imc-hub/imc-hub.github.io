@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION || "",
     other: {
-      me: ["imc.hub.eg@gmail.com"],
+      me: ["training.advisor@imc-hub.com"],
     },
   },
   appleWebApp: {

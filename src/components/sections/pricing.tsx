@@ -11,12 +11,12 @@ const plans = [
     name: "Corporate & Business Training",
     tagline: "B2C & B2B Capability Building",
     price: "From",
-    priceNote: "4000 EGP",
+    priceNote: "8000 EGP",
     description:
-      "Access career discovery and foundational skills training. Our flagship AI for Business — From Zero to Freelance Ready program, plus the Business Readiness Track.",
+      "Access career discovery and foundational skills training. Our flagship AI for Freelance — From Zero to Freelance Ready program, plus the Business Readiness Track.",
     features: [
       "Career Discovery Assessment",
-      "AI for Business — From Zero to Freelance Ready",
+      "AI for Freelance — From Zero to Freelance Ready",
       "Business Readiness Track",
       "Corporate soft skills development",
       "Professional certifications prep",
@@ -52,16 +52,17 @@ const plans = [
   {
     name: "OCTRI — Athletic Performance",
     tagline: "Endurance & Mental Toughness",
-    price: "From EGP 500",
-    priceNote: "/month",
+    price: "From EGP 999",
+    priceNote: "on-site",
     description:
-      "Build mental toughness and physical resilience through structured triathlon preparation, executive performance programs, and fitness coaching.",
+      "Build mental toughness and physical resilience through structured triathlon preparation, executive performance programs, and fitness coaching. Online programs from EGP 800 · Family/Friends discount: 10% on-site, 20% online.",
     features: [
-      "Single Sport Training — EGP 1,500/mo",
-      "Two Sports Combo — EGP 2,500/mo",
-      "Full Triathlon (3 Sports) — EGP 3,000/mo",
-      "Fitness Only — EGP 800/mo",
-      "Nutrition Coaching — EGP 500/mo",
+      "Single Sport Training — EGP 2,000",
+      "Two Sports Combo — EGP 3,500",
+      "Full Triathlon (3 Sports) — EGP 4,500",
+      "Fitness Only — EGP 1,800",
+      "Nutrition Coaching — EGP 999",
+      "One-to-One Private Session — EGP 1,500",
     ],
     cta: "View All Plans",
     href: "https://www.octri-egypt.com/services-offers/offers",
@@ -94,7 +95,7 @@ export function PricingSection() {
             <span className="text-gradient-red">No hidden fees.</span>
           </h2>
           <p className="reveal delay-200 mt-4 text-base leading-relaxed text-muted-foreground">
-            From our flagship AI for Business program to custom corporate
+            From our flagship AI for Freelance program to custom corporate
             solutions and OCTRI athletic performance training.
           </p>
         </div>

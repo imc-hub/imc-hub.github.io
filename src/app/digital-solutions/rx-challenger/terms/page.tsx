@@ -76,7 +76,7 @@ const sections = [
       "Certain features of the App (cloud progress synchronization, leaderboards, cross-device access) require you to create an account. You may register using:",
       "• Email and password (managed via Firebase Authentication);",
       "• Google Sign-In (OAuth 2.0, if you choose this method).",
-      "You are responsible for maintaining the confidentiality of your account credentials and for all activity that occurs under your account. You agree to notify us immediately at imc.hub.eg@gmail.com if you suspect any unauthorized use of your account.",
+      "You are responsible for maintaining the confidentiality of your account credentials and for all activity that occurs under your account. You agree to notify us immediately at training.advisor@imc-hub.com if you suspect any unauthorized use of your account.",
 
       "3.2 Account Information",
       "When creating an account, you must provide accurate, current, and complete information. You agree to update your account information promptly if it changes. We reserve the right to suspend or terminate accounts that provide false or misleading information.",
@@ -323,7 +323,7 @@ const sections = [
       "",
       "Data Controller: Intelligent Mastery Coaching (IMC)",
       "Developer: Ahmed Ezzat",
-      "Email: imc.hub.eg@gmail.com",
+      "Email: training.advisor@imc-hub.com",
       'Subject line: "Terms of Service — Rx Challenger"',
       "Mailing Address: IMC Inc., Attn: Legal, Giza, Egypt",
       "",

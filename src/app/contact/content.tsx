@@ -20,15 +20,15 @@ const contactMethods = [
     icon: Mail,
     title: "Email Us",
     description: "For general inquiries and support",
-    detail: "imc.hub.eg@gmail.com",
-    action: "mailto:imc.hub.eg@gmail.com",
+    detail: "training.advisor@imc-hub.com",
+    action: "mailto:training.advisor@imc-hub.com",
   },
   {
     icon: Building2,
     title: "Sales & Partnerships",
     description: "Corporate training and institutional partnerships",
-    detail: "imc.hub.eg@gmail.com",
-    action: "mailto:imc.hub.eg@gmail.com",
+    detail: "training.advisor@imc-hub.com",
+    action: "mailto:training.advisor@imc-hub.com",
   },
   {
     icon: MapPin,
@@ -132,7 +132,7 @@ ${message}`;
           reply_to: email,
           inquiry_type: inquiryType,
           message: fullMessage,
-          to_email: "imc.hub.eg@gmail.com",
+          to_email: "training.advisor@imc-hub.com",
           to_name: "IMC Team",
         },
         EMAILJS_PUBLIC_KEY,
@@ -146,7 +146,7 @@ ${message}`;
     } catch (error) {
       console.error("EmailJS send failed:", error);
       showToast(
-        "Failed to send message. Please try again or email us directly at imc.hub.eg@gmail.com.",
+        "Failed to send message. Please try again or email us directly at training.advisor@imc-hub.com.",
         "error",
       );
     } finally {
@@ -345,7 +345,7 @@ ${message}`;
 
               <p className="text-center text-xs text-muted-foreground/60">
                 We typically respond within 24 hours. For urgent matters, email
-                us directly at imc.hub.eg@gmail.com.
+                us directly at training.advisor@imc-hub.com.
               </p>
             </form>
           </div>

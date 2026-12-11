@@ -177,7 +177,7 @@ const sections = [
       "",
       "If you enable Analytics in Settings (Settings → Analytics: On), that constitutes your explicit, informed consent for analytics storage. You may withdraw consent at any time by toggling Analytics off — this stops future collection and clears the local analytics buffer. Previously aggregated data in Firebase is retained per the 14-month retention but can no longer be linked to you.",
       "",
-      "For GDPR Art. 7 / LGPD Art. 8 / POPIA S. 11 compliance, we maintain records of your Analytics opt-in (timestamp, version) in Firestore linked to your account. You can request this record via imc.hub.eg@gmail.com.",
+      "For GDPR Art. 7 / LGPD Art. 8 / POPIA S. 11 compliance, we maintain records of your Analytics opt-in (timestamp, version) in Firestore linked to your account. You can request this record via training.advisor@imc-hub.com.",
     ],
   },
   {
@@ -190,7 +190,7 @@ const sections = [
       "Brazil (LGPD): Confirmation, access, correction, anonymization/blocking/deletion, portability, information about sharing, revocation of consent.",
       "South Africa (POPIA): Access, rectification, erasure, restriction, objection, withdrawal of consent.",
       "",
-      "To exercise these rights regarding browser storage: clear storage via browser settings (Section 8) for immediate local effect. For server-side data (Firebase Auth, Firestore, Analytics), contact imc.hub.eg@gmail.com with 'Privacy Request — Rx Challenger'. We verify identity and respond within legal timeframes (30 days GDPR, 45 days CCPA, 15 days LGPD).",
+      "To exercise these rights regarding browser storage: clear storage via browser settings (Section 8) for immediate local effect. For server-side data (Firebase Auth, Firestore, Analytics), contact training.advisor@imc-hub.com with 'Privacy Request — Rx Challenger'. We verify identity and respond within legal timeframes (30 days GDPR, 45 days CCPA, 15 days LGPD).",
     ],
   },
   {
@@ -206,7 +206,7 @@ const sections = [
     title: "12. Contact Us",
     content: [
       "If you have questions about this Cookies Policy, our use of browser storage, or wish to exercise your data rights, please contact us:",
-      "Email: RxChallenger.app@gmail.com (support) or imc.hub.eg@gmail.com (privacy/legal)",
+      "Email: RxChallenger.app@gmail.com (support) or training.advisor@imc-hub.com (privacy/legal)",
       "Data Controller: Intelligent Mastery Coaching (IMC)",
       "Developer: Ahmed Ezzat",
       "Mailing Address: IMC Inc., Attn: Privacy Team, Giza, Egypt",

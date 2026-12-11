@@ -14,7 +14,7 @@ import { WebPageStructuredData } from "@/components/seo/structured-data";
 export const metadata: Metadata = {
   title: "Close the Gap Between Education & Market Reality",
   description:
-    "IMC is a tech-enabled ecosystem with three business units. Our flagship AI for Business — From Zero to Freelance Ready course, plus Corporate & Business Training, Athletic Performance (OCTRI), and Digital Solutions & Technology.",
+    "IMC is a tech-enabled ecosystem with three business units. Our flagship AI for Freelance — From Zero to Freelance Ready course, plus Corporate & Business Training, Athletic Performance (OCTRI), and Digital Solutions & Technology.",
   alternates: {
     canonical: "/",
   },

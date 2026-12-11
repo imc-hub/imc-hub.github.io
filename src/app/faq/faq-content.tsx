@@ -88,7 +88,7 @@ const faqCategories: FaqCategory[] = [
       {
         question: "How does billing work for corporate accounts?",
         answer:
-          "Corporate and B2B billing is handled on a custom basis depending on the size of your organization, the number of users, and the specific programs you need. We offer annual subscription packages and per-seat pricing models. Contact our team at imc.hub.eg@gmail.com to receive a tailored proposal for your organization.",
+          "Corporate and B2B billing is handled on a custom basis depending on the size of your organization, the number of users, and the specific programs you need. We offer annual subscription packages and per-seat pricing models. Contact our team at training.advisor@imc-hub.com to receive a tailored proposal for your organization.",
       },
       {
         question: "How can organizations work with the IMC team?",
@@ -131,7 +131,7 @@ const faqCategories: FaqCategory[] = [
       {
         question: "How do I get help if I have a technical issue?",
         answer:
-          "For technical issues, reach out to us at imc.hub.eg@gmail.com with a description of the problem, the device and browser you are using, and any screenshots that might help us diagnose the issue. We aim to respond within one business day. You can also use the Contact form on our website for a structured support request.",
+          "For technical issues, reach out to us at training.advisor@imc-hub.com with a description of the problem, the device and browser you are using, and any screenshots that might help us diagnose the issue. We aim to respond within one business day. You can also use the Contact form on our website for a structured support request.",
       },
       {
         question: "Is there a community or peer support available?",
@@ -141,7 +141,7 @@ const faqCategories: FaqCategory[] = [
       {
         question: "How do I provide feedback or suggest new features?",
         answer:
-          "We welcome and actively encourage user feedback. You can submit suggestions through our Contact page, email us directly at imc.hub.eg@gmail.com, or use any feedback forms within the platform. Every piece of feedback is reviewed by our team, and the most requested features are prioritized in our development roadmap.",
+          "We welcome and actively encourage user feedback. You can submit suggestions through our Contact page, email us directly at training.advisor@imc-hub.com, or use any feedback forms within the platform. Every piece of feedback is reviewed by our team, and the most requested features are prioritized in our development roadmap.",
       },
     ],
   },
@@ -157,7 +157,7 @@ const faqCategories: FaqCategory[] = [
       {
         question: "Can I delete my account and data?",
         answer:
-          'Yes. You have full control over your data. You can request complete account deletion at any time by emailing us at imc.hub.eg@gmail.com with the subject line "Account Deletion Request." We will permanently remove your account, assessment history, and all associated personal data within 30 days, in compliance with applicable data protection regulations.',
+          'Yes. You have full control over your data. You can request complete account deletion at any time by emailing us at training.advisor@imc-hub.com with the subject line "Account Deletion Request." We will permanently remove your account, assessment history, and all associated personal data within 30 days, in compliance with applicable data protection regulations.',
       },
       {
         question: "Is my assessment data shared with employers?",
@@ -173,12 +173,12 @@ const faqCategories: FaqCategory[] = [
       {
         question: "How can I contact the IMC team?",
         answer:
-          "You can reach us through several channels: (1) Email us at imc.hub.eg@gmail.com for general inquiries or support; (2) Use the Contact form on our website for structured messages; or (3) Reach out through our Contact page to schedule a consultation for corporate and B2B inquiries. We aim to respond to all inquiries within one business day.",
+          "You can reach us through several channels: (1) Email us at training.advisor@imc-hub.com for general inquiries or support; (2) Use the Contact form on our website for structured messages; or (3) Reach out through our Contact page to schedule a consultation for corporate and B2B inquiries. We aim to respond to all inquiries within one business day.",
       },
       {
         question: "Do you offer phone or video consultations?",
         answer:
-          "Currently, our primary communication channels are email and the website contact form. For corporate and B2B inquiries, we can arrange video consultations to discuss your organization's specific needs. Reach out to imc.hub.eg@gmail.com to schedule a call.",
+          "Currently, our primary communication channels are email and the website contact form. For corporate and B2B inquiries, we can arrange video consultations to discuss your organization's specific needs. Reach out to training.advisor@imc-hub.com to schedule a call.",
       },
       {
         question: "How do I stay informed about new programs and updates?",
@@ -188,7 +188,7 @@ const faqCategories: FaqCategory[] = [
       {
         question: "Does IMC work with partners and resellers?",
         answer:
-          "Yes. IMC is open to partnerships with training organizations, consulting firms, educational institutions, and corporate training departments that want to integrate our assessments and programs into their offerings. If you are interested in a partnership, please contact us at imc.hub.eg@gmail.com to discuss how we can work together.",
+          "Yes. IMC is open to partnerships with training organizations, consulting firms, educational institutions, and corporate training departments that want to integrate our assessments and programs into their offerings. If you are interested in a partnership, please contact us at training.advisor@imc-hub.com to discuss how we can work together.",
       },
     ],
   },

@@ -40,14 +40,14 @@ export function OrganizationStructuredData() {
       {
         "@type": "ContactPoint",
         contactType: "customer service",
-        email: "imc.hub.eg@gmail.com",
+        email: "training.advisor@imc-hub.com",
         areaServed: "Worldwide",
         availableLanguage: ["English"],
       },
       {
         "@type": "ContactPoint",
         contactType: "sales",
-        email: "imc.hub.eg@gmail.com",
+        email: "training.advisor@imc-hub.com",
       },
     ],
     sameAs: ["https://github.com/imc-hub"],
@@ -132,11 +132,11 @@ export function AcademyStructuredData() {
     url: `${SITE_URL}/academy`,
     parentOrganization: { "@id": `${SITE_URL}/#organization` },
     description:
-      "IMC Academy is our Corporate & Business Training hub — home to AI for Business — From Zero to Freelance Ready, plus the Business Readiness Track.",
+      "IMC Academy is our Corporate & Business Training hub — home to AI for Freelance — From Zero to Freelance Ready, plus the Business Readiness Track.",
     course: [
       {
         "@type": "Course",
-        name: "AI for Business — From Zero to Freelance Ready",
+        name: "AI for Freelance — From Zero to Freelance Ready",
         description:
           "Master AI tools and build a freelance career from scratch. Practical, hands-on program for students, graduates, career changers, and professionals.",
         provider: { "@id": `${SITE_URL}/#organization` },
@@ -154,7 +154,7 @@ export function AcademyStructuredData() {
         },
         offers: {
           "@type": "Offer",
-          price: "4000",
+          price: "8000",
           priceCurrency: "EGP",
           availability: "https://schema.org/InStock",
         },
