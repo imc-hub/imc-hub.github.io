@@ -1,11 +1,8 @@
 "use client";
 
-import {
-  ClipboardCheck,
-  GraduationCap,
-  Dumbbell,
-  MonitorSmartphone,
-} from "lucide-react";
+import Link from "next/link";
+
+import { ClipboardCheck, GraduationCap, MonitorSmartphone } from "lucide-react";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
 const steps = [
@@ -31,13 +28,14 @@ const steps = [
   },
   {
     step: 3,
-    icon: Dumbbell,
+    icon: undefined,
+    image: "/octri_logo.webp",
     title: "Strengthen",
     description:
       "Develop mental toughness and physical resilience through OCTRI's athletic performance and executive endurance programs.",
     detail: "Athletic Performance — OCTRI",
     color: "text-emerald-400",
-    bgColor: "bg-emerald-500/10",
+    bgColor: "bg-imc-teal/10",
   },
   {
     step: 4,
@@ -87,7 +85,45 @@ export function HowItWorksSection() {
                 <div
                   className={`mx-auto flex h-16 w-16 items-center justify-center rounded-2xl ${item.bgColor} ring-1 ring-white/[0.06] transition-all duration-300 group-hover:scale-110`}
                 >
-                  <Icon className={`h-7 w-7 ${item.color}`} />
+                  {item.image ? (
+                    item.step === 3 ? (
+                      <Link
+                        href="https://www.octri-egypt.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block"
+                      >
+                        <img
+                          src={item.image}
+                          alt={`${item.title} icon`}
+                          className="h-7 w-7 object-contain"
+                          width={28}
+                          height={28}
+                        />
+                      </Link>
+                    ) : (
+                      <img
+                        src={item.image}
+                        alt={`${item.title} icon`}
+                        className="h-7 w-7 object-contain"
+                        width={28}
+                        height={28}
+                      />
+                    )
+                  ) : Icon ? (
+                    <Link
+                      href={
+                        item.step === 1
+                          ? "/assessment"
+                          : item.step === 2
+                            ? "/academy"
+                            : "/digital-solutions"
+                      }
+                      className="inline-block"
+                    >
+                      <Icon className={`h-7 w-7 ${item.color}`} />
+                    </Link>
+                  ) : null}
                 </div>
 
                 <div
@@ -103,7 +139,37 @@ export function HowItWorksSection() {
                   {item.description}
                 </p>
                 <p className={`mt-2 text-xs font-semibold ${item.color}`}>
-                  {item.detail}
+                  {item.step === 3 ? (
+                    <Link
+                      href="https://www.octri-egypt.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-emerald-400 hover:text-emerald-300 underline hover:no-underline"
+                    >
+                      {item.detail}
+                    </Link>
+                  ) : item.step === 1 ? (
+                    <Link
+                      href="/assessment"
+                      className="text-imc-red hover:text-imc-red-light underline hover:no-underline"
+                    >
+                      {item.detail}
+                    </Link>
+                  ) : item.step === 2 ? (
+                    <Link
+                      href="/academy"
+                      className="text-imc-teal hover:text-imc-teal-dark underline hover:no-underline"
+                    >
+                      {item.detail}
+                    </Link>
+                  ) : (
+                    <Link
+                      href="/digital-solutions"
+                      className="text-imc-gold hover:text-imc-gold-dark underline hover:no-underline"
+                    >
+                      {item.detail}
+                    </Link>
+                  )}
                 </p>
 
                 {item.step < 4 && (

@@ -1,16 +1,24 @@
 "use client";
 
 import Link from "next/link";
-import {
-  ArrowRight,
-  GraduationCap,
-  Dumbbell,
-  MonitorSmartphone,
-} from "lucide-react";
+import { ArrowRight, GraduationCap, MonitorSmartphone } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
-const pillars = [
+type Pillar = {
+  icon?: React.ComponentType<{ className?: string }>;
+  image?: string;
+  name: string;
+  tagline: string;
+  description: string;
+  features: string[];
+  color: string;
+  bgColor: string;
+  borderColor: string;
+  glowColor: string;
+};
+
+const pillars: Pillar[] = [
   {
     icon: GraduationCap,
     name: "Corporate & Business Training",
@@ -30,7 +38,8 @@ const pillars = [
     glowColor: "group-hover:shadow-[0_0_30px_-10px_rgba(220,38,38,0.15)]",
   },
   {
-    icon: Dumbbell,
+    icon: undefined,
+    image: "/octri_logo.webp",
     name: "Athletic Performance — OCTRI",
     tagline: "Mental Toughness & Physical Endurance",
     description:
@@ -43,7 +52,7 @@ const pillars = [
       "High-performance habits & discipline",
     ],
     color: "text-emerald-400",
-    bgColor: "bg-emerald-500/8",
+    bgColor: "bg-imc-teal/8",
     borderColor: "hover:border-emerald-500/20",
     glowColor: "group-hover:shadow-[0_0_30px_-10px_rgba(16,185,129,0.15)]",
   },
@@ -105,7 +114,33 @@ export function EcosystemSection() {
                 <div
                   className={`inline-flex h-12 w-12 items-center justify-center rounded-xl ${pillar.bgColor} ring-1 ring-white/[0.06]`}
                 >
-                  <Icon className={`h-6 w-6 ${pillar.color}`} />
+                  {pillar.image ? (
+                    <Link
+                      href="https://www.octri-egypt.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block"
+                    >
+                      <img
+                        src={pillar.image}
+                        alt={`${pillar.name} logo`}
+                        className="h-6 w-6 object-contain"
+                        width={24}
+                        height={24}
+                      />
+                    </Link>
+                  ) : Icon ? (
+                    <Link
+                      href={
+                        pillar.name.includes("Digital")
+                          ? "/digital-solutions"
+                          : "/academy"
+                      }
+                      className="inline-block"
+                    >
+                      <Icon className={`h-6 w-6 ${pillar.color}`} />
+                    </Link>
+                  ) : null}
                 </div>
 
                 <h3 className="mt-5 text-xl font-bold text-white">
@@ -139,7 +174,7 @@ export function EcosystemSection() {
                         ? "https://www.octri-egypt.com/"
                         : pillar.name.includes("Digital")
                           ? "/digital-solutions"
-                          : "/#get-started"
+                          : "/academy"
                     }
                     {...(pillar.name.includes("OCTRI")
                       ? { target: "_blank", rel: "noopener noreferrer" }

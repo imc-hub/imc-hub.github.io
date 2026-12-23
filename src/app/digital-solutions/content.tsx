@@ -1,12 +1,13 @@
 "use client";
 
+import Link from "next/link";
+
 import {
   ArrowRight,
   MonitorSmartphone,
   Gamepad2,
   Smartphone,
   GraduationCap,
-  Dumbbell,
   BarChart3,
   Shield,
   Zap,
@@ -396,7 +397,9 @@ export function DigitalSolutionsContent() {
           <div className="mt-16 grid grid-cols-1 gap-6 lg:grid-cols-2">
             <div className="reveal-left group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-red/20 hover-lift sm:p-8">
               <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-imc-red/8 ring-1 ring-white/[0.06]">
-                <GraduationCap className="h-6 w-6 text-imc-red" />
+                <Link href="/academy" className="inline-block">
+                  <GraduationCap className="h-6 w-6 text-imc-red" />
+                </Link>
               </div>
               <h3 className="mt-5 text-xl font-bold text-white">
                 Corporate & Business Training
@@ -419,8 +422,21 @@ export function DigitalSolutionsContent() {
               </div>
             </div>
             <div className="reveal-right group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-emerald-500/20 hover-lift sm:p-8">
-              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/8 ring-1 ring-white/[0.06]">
-                <Dumbbell className="h-6 w-6 text-emerald-400" />
+              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-imc-teal/8 ring-1 ring-white/[0.06]">
+                <Link
+                  href="https://www.octri-egypt.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block"
+                >
+                  <img
+                    src="/octri_logo.webp"
+                    alt="OCTRI logo"
+                    className="h-6 w-6 object-contain"
+                    width={24}
+                    height={24}
+                  />
+                </Link>
               </div>
               <h3 className="mt-5 text-xl font-bold text-white">
                 Athletic Performance — OCTRI

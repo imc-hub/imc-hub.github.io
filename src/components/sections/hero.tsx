@@ -119,9 +119,16 @@ export function HeroSection() {
           <Link
             key="corporate"
             href="/academy"
-            className="reveal delay-300 group rounded-xl border border-white/[0.06] bg-gradient-to-br from-imc-red/10 to-transparent p-5 text-center backdrop-blur-sm transition-all duration-300 hover-lift hover:border-imc-red/20 block"
+            className="reveal delay-200 group relative rounded-2xl border-2 border-imc-red/20 bg-imc-red/5 p-8 text-center backdrop-blur-md transition-all duration-300 hover:border-imc-red/40 hover:bg-imc-red/10 hover:shadow-[0_0_40px_rgba(220,38,38,0.15)] block"
           >
-            <span data-icon="breathe" className="text-2xl inline-block">
+            {/* Continuous sparkle spotlight */}
+            <div className="absolute inset-0 overflow-hidden rounded-2xl pointer-events-none">
+              <div className="animate-shimmer absolute inset-0 h-full w-full" />
+            </div>
+            <span
+              data-icon="breathe"
+              className="text-3xl inline-block relative z-10"
+            >
               🎯
             </span>
             <p className="mt-2 text-sm font-semibold text-foreground">
@@ -137,15 +144,22 @@ export function HeroSection() {
             href="https://www.octri-egypt.com/"
             target="_blank"
             rel="noopener noreferrer"
-            className="reveal delay-400 group rounded-xl border border-white/[0.06] bg-gradient-to-br from-emerald-500/10 to-transparent p-5 text-center backdrop-blur-sm transition-all duration-300 hover-lift hover:border-emerald-500/20 block"
+            className="reveal delay-250 group relative rounded-2xl border-2 border-imc-teal/20 bg-imc-teal/5 p-8 text-center backdrop-blur-md transition-all duration-300 hover:border-imc-teal/40 hover:bg-imc-teal/10 hover:shadow-[0_0_40px_rgba(0,180,216,0.15)] block"
           >
-            <span data-icon="float" className="inline-block h-6 w-6">
+            {/* Continuous sparkle spotlight */}
+            <div className="absolute inset-0 overflow-hidden rounded-2xl pointer-events-none">
+              <div className="animate-shimmer absolute inset-0 h-full w-full" />
+            </div>
+            <span
+              data-icon="float"
+              className="inline-block h-8 w-8 relative z-10"
+            >
               <img
                 src="/octri_logo.webp"
                 alt="Athletic Performance — OCTRI"
                 className="h-full w-full object-contain"
-                width={24}
-                height={24}
+                width={28}
+                height={28}
               />
             </span>
             <p className="mt-2 text-sm font-semibold text-foreground">
@@ -159,9 +173,16 @@ export function HeroSection() {
           <Link
             key="digital"
             href="/digital-solutions"
-            className="reveal delay-500 group rounded-xl border border-white/[0.06] bg-gradient-to-br from-imc-gold/10 to-transparent p-5 text-center backdrop-blur-sm transition-all duration-300 hover-lift hover:border-imc-gold/20 block"
+            className="reveal delay-300 group relative rounded-2xl border-2 border-imc-gold/20 bg-imc-gold/5 p-8 text-center backdrop-blur-md transition-all duration-300 hover:border-imc-gold/40 hover:bg-imc-gold/10 hover:shadow-[0_0_40px_rgba(245,166,35,0.15)] block"
           >
-            <span data-icon="rotate" className="text-2xl inline-block">
+            {/* Continuous sparkle spotlight */}
+            <div className="absolute inset-0 overflow-hidden rounded-2xl pointer-events-none">
+              <div className="animate-shimmer absolute inset-0 h-full w-full" />
+            </div>
+            <span
+              data-icon="rotate"
+              className="text-3xl inline-block relative z-10"
+            >
               🚀
             </span>
             <p className="mt-2 text-sm font-semibold text-foreground">

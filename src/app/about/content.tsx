@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import {
   Target,
   Eye,
@@ -8,7 +10,6 @@ import {
   Code,
   GraduationCap,
   Megaphone,
-  Dumbbell,
   MonitorSmartphone,
 } from "lucide-react";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
@@ -48,14 +49,16 @@ const businessUnits = [
       "B2C and B2B training empowering high school pupils, university students, career changers, and corporate teams. Covers data analysis, AI tools, business skills, professional development, soft skills, and career readiness.",
     color: "text-imc-red",
     bgColor: "bg-imc-red/10",
+    link: "/academy",
   },
   {
-    icon: Dumbbell,
+    image: "/octri_logo.webp",
     name: "Athletic Performance — OCTRI",
     description:
       "A specialized sports academy focused on mental toughness, physical endurance, triathlon training, and executive performance. Building resilience, discipline, and elite performance capacity.",
-    color: "text-emerald-400",
-    bgColor: "bg-emerald-500/10",
+    color: "text-imc-teal",
+    bgColor: "bg-imc-teal/10",
+    link: "https://www.octri-egypt.com/",
   },
   {
     icon: MonitorSmartphone,
@@ -64,6 +67,7 @@ const businessUnits = [
       "Gamified EdTech platforms, mobile applications, digital learning systems, and organizational development tools — built on real-world case simulations and applied learning methodologies.",
     color: "text-imc-gold",
     bgColor: "bg-imc-gold/10",
+    link: "/digital-solutions",
   },
 ];
 
@@ -215,7 +219,9 @@ export function AboutPageContent() {
 
           <div className="mt-16 grid grid-cols-1 gap-6 lg:grid-cols-3">
             {businessUnits.map((unit, i) => {
-              const Icon = unit.icon;
+              const Icon = unit.icon as React.ComponentType<{
+                className?: string;
+              }>;
               return (
                 <div
                   key={unit.name}
@@ -224,7 +230,26 @@ export function AboutPageContent() {
                   <div
                     className={`inline-flex h-12 w-12 items-center justify-center rounded-xl ${unit.bgColor} ring-1 ring-white/[0.06]`}
                   >
-                    <Icon className={`h-6 w-6 ${unit.color}`} />
+                    {unit.image ? (
+                      <Link
+                        href={unit.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block"
+                      >
+                        <img
+                          src={unit.image}
+                          alt={`${unit.name} logo`}
+                          className="h-6 w-6 object-contain"
+                          width={24}
+                          height={24}
+                        />
+                      </Link>
+                    ) : (
+                      <Link href={unit.link} className="inline-block">
+                        <Icon className={`h-6 w-6 ${unit.color}`} />
+                      </Link>
+                    )}
                   </div>
                   <h3 className="mt-4 text-lg font-bold text-white">
                     {unit.name}
