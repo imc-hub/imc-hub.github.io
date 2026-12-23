@@ -3,7 +3,6 @@
 import {
   ArrowRight,
   Download,
-  Monitor,
   Smartphone,
   Cloud,
   BookOpen,
@@ -19,7 +18,6 @@ import {
   GraduationCap,
   Users,
   Star,
-  Terminal,
   Globe,
   BookOpen as BookOpenIcon,
   HelpCircle,
@@ -116,7 +114,7 @@ const benefits = [
     icon: Smartphone,
     title: "Learn Anywhere",
     description:
-      "Available on Android, Windows, Linux, and as a PWA — learn at your own pace, on any device.",
+      "Available on Android and as a PWA — learn at your own pace, on any device.",
   },
 ];
 
@@ -225,38 +223,6 @@ export function RxChallengerPageContent() {
                   <img
                     src="/rx-challenger/googleplay.png"
                     alt="Get it on Google Play"
-                    className="h-10"
-                    width={140}
-                    height={40}
-                  />
-                </a>
-                <a
-                  href="https://github.com/rxchallenger/rxchallenger.github.io/raw/refs/heads/main/download/rxchallenger.exe"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-opacity hover:opacity-80"
-                  aria-label="Download Rx Challenger for Windows"
-                >
-                  <img
-                    src="/rx-challenger/windows.png"
-                    alt="Download for Windows"
-                    className="h-10"
-                    width={140}
-                    height={40}
-                  />
-                </a>
-              </div>
-              <div className="flex items-center justify-center gap-4 flex-wrap">
-                <a
-                  href="https://github.com/rxchallenger/RxChallenger/raw/refs/heads/main/builds/linux/rxchallenger.x86_64"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-opacity hover:opacity-80"
-                  aria-label="Download Rx Challenger for Linux"
-                >
-                  <img
-                    src="/rx-challenger/BadgeLinux.png"
-                    alt="Download for Linux"
                     className="h-10"
                     width={140}
                     height={40}
@@ -569,9 +535,7 @@ export function RxChallengerPageContent() {
             </p>
             <h2 className="reveal delay-100 mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
               Available on{" "}
-              <span className="text-gradient-gold">
-                Android, Windows, Linux &amp; PWA
-              </span>
+              <span className="text-gradient-gold">Android &amp; PWA</span>
             </h2>
             <p className="reveal delay-200 mt-4 text-base leading-relaxed text-muted-foreground">
               Rx Challenger is a cross-platform application built for pharmacy
@@ -602,68 +566,6 @@ export function RxChallengerPageContent() {
                   <img
                     src="/rx-challenger/googleplay.png"
                     alt="Get it on Google Play"
-                    className="h-8"
-                    width={120}
-                    height={32}
-                  />
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
-              </div>
-            </div>
-            <div className="reveal-right group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-sky-500/20 hover-lift sm:p-8">
-              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/8 ring-1 ring-white/[0.06]">
-                <Monitor className="h-6 w-6 text-sky-400" />
-              </div>
-              <h3 className="mt-5 text-xl font-bold text-white">
-                Windows Desktop
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Prefer learning on a bigger screen? Rx Challenger is also
-                available as a Windows desktop application with full feature
-                parity.
-              </p>
-              <div className="mt-6">
-                <a
-                  href="https://github.com/rxchallenger/rxchallenger.github.io/raw/refs/heads/main/download/rxchallenger.exe"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-medium text-sky-400 transition-all duration-200 hover:gap-3"
-                  aria-label="Download Rx Challenger for Windows"
-                >
-                  <img
-                    src="/rx-challenger/windows.png"
-                    alt="Download for Windows"
-                    className="h-8"
-                    width={120}
-                    height={32}
-                  />
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
-              </div>
-            </div>
-            <div className="reveal-left group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-emerald-500/20 hover-lift sm:p-8">
-              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/8 ring-1 ring-white/[0.06]">
-                <Terminal className="h-6 w-6 text-emerald-400" />
-              </div>
-              <h3 className="mt-5 text-xl font-bold text-white">
-                Linux Desktop
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Linux users can run Rx Challenger natively. Download the x86_64
-                build and start mastering prescriptions on your preferred
-                distribution.
-              </p>
-              <div className="mt-6">
-                <a
-                  href="https://github.com/rxchallenger/RxChallenger/raw/refs/heads/main/builds/linux/rxchallenger.x86_64"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-medium text-emerald-400 transition-all duration-200 hover:gap-3"
-                  aria-label="Download Rx Challenger for Linux"
-                >
-                  <img
-                    src="/rx-challenger/BadgeLinux.png"
-                    alt="Download for Linux"
                     className="h-8"
                     width={120}
                     height={32}

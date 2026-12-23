@@ -10,12 +10,12 @@ const faqItems = [
   {
     question: "What is IMC Academy?",
     answer:
-      "IMC Academy is our Corporate & Business Training hub — home to our flagship program AI for Freelance — From Zero to Freelance Ready, plus the Business Readiness Track. It is one of IMC's three business units, alongside Athletic Performance (OCTRI) and Digital Solutions & Technology.",
+      "IMC Academy is our Corporate & Business Training hub — home to our flagship program AI for Freelance — From Zero to Freelance Ready, plus AI for You, AI for Education, AI for Business, and the Business Readiness Track. It is one of IMC's three business units, alongside Athletic Performance (OCTRI) and Digital Solutions & Technology.",
   },
   {
     question: "What courses are available?",
     answer:
-      "Our flagship program AI for Freelance — From Zero to Freelance Ready is currently enrolling. The Business Readiness Track is also available for corporate preparation.",
+      "We offer AI for Freelance — From Zero to Freelance Ready (8000 EGP), AI for You (12000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track for corporate preparation.",
   },
   {
     question: "How are IMC Academy courses delivered?",
@@ -28,9 +28,19 @@ const faqItems = [
       "The AI for Freelance — From Zero to Freelance Ready program is 8000 EGP, covering the full training from fundamentals to freelance readiness.",
   },
   {
-    question: "Who is the AI for Freelance course for?",
+    question: "How much do the other courses cost?",
     answer:
-      "The course is designed for students, graduates, career changers, freelancers, and professionals interested in leveraging AI for business and building a freelance career.",
+      "AI for You is 12000 EGP, AI for Education is 8000 EGP, and AI for Business is 10000 EGP. Each program includes its full curriculum and practical exercises.",
+  },
+  {
+    question: "Who are these courses for?",
+    answer:
+      "The courses are designed for students, graduates, career changers, freelancers, educators, and professionals interested in leveraging AI for business, teaching, or everyday productivity.",
+  },
+  {
+    question: "How do I register for a course?",
+    answer:
+      "Click Register Now on any course card to open the enrollment form. For general inquiries or the Business Readiness Track, reach out via the Contact Us page or email training.advisor@imc-hub.com.",
   },
   {
     question: "How do I get support?",
@@ -42,7 +52,7 @@ const faqItems = [
 export const metadata: Metadata = {
   title: "IMC Academy — Corporate & Business Training",
   description:
-    "IMC Academy is our Corporate & Business Training hub — AI for Freelance — From Zero to Freelance Ready, Business Readiness Track, and professional development.",
+    "IMC Academy is our Corporate & Business Training hub — AI for Freelance (8000 EGP), AI for You (12000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track.",
   alternates: {
     canonical: "/academy",
   },
@@ -52,7 +62,7 @@ export const metadata: Metadata = {
     siteName: "IMC — Intelligent Mastery Coaching",
     title: "IMC Academy — Corporate & Business Training",
     description:
-      "AI for Freelance — From Zero to Freelance Ready, Business Readiness Track, and professional development programs.",
+      "AI for Freelance, AI for You, AI for Education, AI for Business, and the Business Readiness Track — practical AI training programs.",
     images: [
       {
         url: "https://imc-hub.github.io/og-image.png",
@@ -66,7 +76,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "IMC Academy — Corporate & Business Training",
     description:
-      "AI for Freelance — From Zero to Freelance Ready, Business Readiness Track, and professional development programs.",
+      "AI for Freelance, AI for You, AI for Education, AI for Business, and the Business Readiness Track — practical AI training programs.",
     images: ["https://imc-hub.github.io/og-image.png"],
   },
 };
@@ -76,7 +86,7 @@ export default function AcademyPage() {
     <PageLayout>
       <WebPageStructuredData
         title="IMC Academy — Corporate & Business Training"
-        description="AI for Freelance — From Zero to Freelance Ready, Business Readiness Track, and professional development programs."
+        description="AI for Freelance (8000 EGP), AI for You (12000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track."
         url="https://imc-hub.github.io/academy"
         breadcrumb={[
           { name: "Home", item: "https://imc-hub.github.io/" },

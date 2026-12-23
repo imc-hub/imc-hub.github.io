@@ -139,8 +139,14 @@ export function HeroSection() {
             rel="noopener noreferrer"
             className="reveal delay-400 group rounded-xl border border-white/[0.06] bg-gradient-to-br from-emerald-500/10 to-transparent p-5 text-center backdrop-blur-sm transition-all duration-300 hover-lift hover:border-emerald-500/20 block"
           >
-            <span data-icon="float" className="text-2xl inline-block">
-              ⚡
+            <span data-icon="float" className="inline-block h-6 w-6">
+              <img
+                src="/octri_logo.webp"
+                alt="Athletic Performance — OCTRI"
+                className="h-full w-full object-contain"
+                width={24}
+                height={24}
+              />
             </span>
             <p className="mt-2 text-sm font-semibold text-foreground">
               Athletic Performance — OCTRI

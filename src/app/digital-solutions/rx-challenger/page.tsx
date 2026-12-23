@@ -20,7 +20,7 @@ const faqItems = [
   {
     question: "What platforms does Rx Challenger run on?",
     answer:
-      "Rx Challenger is available on Android via Google Play Store and on Windows as a desktop application.",
+      "Rx Challenger is available on Android via Google Play Store and as a Progressive Web App.",
   },
   {
     question: "Is Rx Challenger free?",
