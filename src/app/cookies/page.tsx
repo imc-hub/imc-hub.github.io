@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageLayout } from "@/components/layout/page-layout";
 import { WebPageStructuredData } from "@/components/seo/structured-data";
+import { PreferenceCenterSection } from "@/components/cookie-consent/preference-center-section";
 
 export const metadata: Metadata = {
   title: "Cookie Declaration",
@@ -332,6 +333,9 @@ export default function CookiesPage() {
           </div>
         </div>
       </section>
+
+      {/* Preference Center */}
+      <PreferenceCenterSection />
 
       {/* CTA Banner */}
       <section className="bg-secondary/30 py-12 sm:py-16">

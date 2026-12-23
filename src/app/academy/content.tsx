@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import {
   BookOpen,
   ArrowRight,
@@ -7,7 +9,6 @@ import {
   Briefcase,
   MessageCircle,
   Lightbulb,
-  Dumbbell,
   MonitorSmartphone,
   BrainCircuit,
   BarChart3,
@@ -907,7 +908,13 @@ export function AcademyContent() {
           <div className="mt-16 grid grid-cols-1 gap-6 lg:grid-cols-2">
             <div className="reveal-left group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-gold/20 hover-lift sm:p-8">
               <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-imc-gold/8 ring-1 ring-white/[0.06]">
-                <MonitorSmartphone className="h-6 w-6 text-imc-gold" />
+                <img
+                  src="/rx-challenger/rx_325x325.png"
+                  alt="Rx Challenger logo"
+                  className="h-6 w-6 object-contain"
+                  width={24}
+                  height={24}
+                />
               </div>
               <h3 className="mt-5 text-xl font-bold text-white">
                 Digital Solutions & Technology
@@ -931,8 +938,21 @@ export function AcademyContent() {
               </div>
             </div>
             <div className="reveal-right group rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-emerald-500/20 hover-lift sm:p-8">
-              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/8 ring-1 ring-white/[0.06]">
-                <Dumbbell className="h-6 w-6 text-emerald-400" />
+              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-imc-teal/8 ring-1 ring-white/[0.06]">
+                <Link
+                  href="https://www.octri-egypt.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block"
+                >
+                  <img
+                    src="/octri_logo.webp"
+                    alt="OCTRI logo"
+                    className="h-6 w-6 object-contain"
+                    width={24}
+                    height={24}
+                  />
+                </Link>
               </div>
               <h3 className="mt-5 text-xl font-bold text-white">
                 Athletic Performance — OCTRI
