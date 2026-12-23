@@ -70,6 +70,8 @@ Gamified EdTech platforms and mobile applications that make learning engaging, m
 - **Accessibility** — Semantic HTML, ARIA labels, keyboard navigation
 - **Progressive Web App** — Installable, offline-capable with service worker caching
 - **Contact Form** — EmailJS-powered contact form with validation
+- **Cookie Preference Center** — Granular cookie consent management with accept/reject/customize options
+- **Hero Spotlight Animation** — Continuous shimmer spotlight on the 3 Business Unit Cards
 - **Dynamic Sitemap** — Auto-generated `sitemap.xml` with priorities and change frequency
 - **Structured Data** — JSON-LD for Organization, WebPage, FAQ, Course, Quiz, and Product schemas
 - **Social Sharing** — Optimized preview cards for WhatsApp, LinkedIn, Facebook, X/Twitter
@@ -106,6 +108,15 @@ imc-hub.github.io/
 │   ├── favicon-16x16.png     # 16×16 favicon
 │   ├── favicon-32x32.png     # 32×32 favicon
 │   ├── og-image.png          # Social sharing preview (1200×630)
+│   ├── og-image-square.png   # Square social sharing preview
+│   ├── imc-logo-animation.mp4 # Hero logo animation video
+│   ├── octri_logo.webp       # OCTRI (Athletic Performance) logo
+│   ├── emad_anas.webp        # Testimonial photo
+│   ├── mohamed_saad.webp     # Testimonial photo
+│   ├── ahmed_sabry.webp      # Testimonial photo
+│   ├── sarah_mansour.webp    # Testimonial photo
+│   ├── karim_fathy.webp      # Testimonial photo
+│   ├── nour_hassan.webp      # Testimonial photo
 │   ├── manifest.json         # PWA app manifest
 │   └── sw.js                 # Workbox service worker
 ├── scripts/
@@ -124,6 +135,7 @@ imc-hub.github.io/
 │   │   ├── assessment/       # Career readiness quiz
 │   │   ├── contact/          # Contact form + FAQ
 │   │   ├── faq/              # Frequently asked questions
+│   │   ├── cookies/          # Cookie Declaration + Preference Center
 │   │   ├── privacy/          # Privacy policy
 │   │   └── terms/            # Terms of service
 │   ├── components/
@@ -131,7 +143,8 @@ imc-hub.github.io/
 │   │   ├── sections/         # Homepage sections (hero, stats, ecosystem, etc.)
 │   │   ├── ui/               # Reusable UI components (button, card, input, etc.)
 │   │   ├── seo/              # Structured data (JSON-LD) components
-│   │   └── pwa/              # Install prompt, update toast
+│   │   ├── pwa/              # Install prompt, update toast
+│   │   └── cookie-consent/   # Cookie banner, consent provider, preference center
 │   └── lib/
 │       └── utils.ts          # Utility functions (cn, etc.)
 ├── .github/
