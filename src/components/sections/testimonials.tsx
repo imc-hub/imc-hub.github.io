@@ -94,13 +94,14 @@ export function TestimonialsSection() {
               </blockquote>
 
               <div className="mt-6 flex items-center gap-3 border-t border-white/[0.06] pt-5">
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-dark-700 ring-1 ring-white/[0.08]">
-                  <span className="text-xs font-bold text-imc-red">
-                    {t.name
-                      .split(" ")
-                      .map((n) => n[0])
-                      .join("")}
-                  </span>
+                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-dark-700 ring-1 ring-white/[0.08] overflow-hidden">
+                  <img
+                    src={`/${t.name.toLowerCase().replace(" ", "_")}.webp`}
+                    alt={t.name}
+                    className="h-full w-full object-cover"
+                    width={40}
+                    height={40}
+                  />
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-white">{t.name}</p>
