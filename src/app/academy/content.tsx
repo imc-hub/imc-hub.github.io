@@ -73,13 +73,195 @@ const roadmapModules = [
   },
 ];
 
-const highlights = [
-  { icon: Zap, label: "Boost Your Skills" },
-  { icon: Globe, label: "Get Freelance Opportunities" },
-  { icon: BrainCircuit, label: "Build Your Future with AI" },
-  { icon: BriefcaseBusiness, label: "Real-world business applications" },
-  { icon: GraduationCap, label: "Professional freelancing readiness" },
-  { icon: Bot, label: "AI productivity tools" },
+// Module roadmap for every course, shown together in the roadmap section.
+const courseRoadmaps = [
+  {
+    icon: BrainCircuit,
+    name: "AI for Freelance",
+    subtitle: "From Zero to Freelance Ready",
+    price: "8000 EGP",
+    color: "text-imc-red",
+    bgColor: "bg-imc-red/8",
+    modules: roadmapModules,
+  },
+  {
+    icon: Bot,
+    name: "AI for You",
+    subtitle: "Your Personal AI Companion",
+    price: "12000 EGP",
+    color: "text-imc-gold",
+    bgColor: "bg-imc-gold/8",
+    modules: [
+      {
+        icon: Clock,
+        title: "Daily Productivity & Time Management",
+        description:
+          "Build habits that use AI to cut busywork — triage tasks, automate repetitive steps, and protect your focus for work that matters.",
+      },
+      {
+        icon: MessageCircle,
+        title: "Smart Writing & Email Assistance",
+        description:
+          "Draft, rewrite, and polish emails and documents faster while keeping your voice and accuracy intact.",
+      },
+      {
+        icon: Bot,
+        title: "Creative Content & Image Generation",
+        description:
+          "Generate and refine creative content and images for social posts, presentations, and personal projects.",
+      },
+      {
+        icon: Zap,
+        title: "Prompt Engineering for Everyday Life",
+        description:
+          "Learn prompt patterns that produce consistent, useful results from the AI tools you use every day.",
+      },
+      {
+        icon: FolderKanban,
+        title: "Building Your Personal AI Workflow",
+        description:
+          "Combine your favorite tools into one personal workflow that fits how you actually work.",
+      },
+      {
+        icon: CalendarDays,
+        title: "Personal Finance & Planning with AI",
+        description:
+          "Use AI for budgeting, planning, and goal setting with clear, careful financial decisions.",
+      },
+    ],
+  },
+  {
+    icon: GraduationCap,
+    name: "AI for Education",
+    subtitle: "Smart Learning & Teaching",
+    price: "8000 EGP",
+    color: "text-imc-red",
+    bgColor: "bg-imc-red/8",
+    modules: [
+      {
+        icon: MonitorSmartphone,
+        title: "AI in Modern Classrooms",
+        description:
+          "See how AI fits into everyday teaching — planning, differentiation, and classroom support that save time.",
+      },
+      {
+        icon: BookOpen,
+        title: "Smart Lesson Planning & Content",
+        description:
+          "Create lessons, materials, and activities that match your curriculum and your students' needs.",
+      },
+      {
+        icon: GraduationCap,
+        title: "Interactive Assessments & Quizzes",
+        description:
+          "Design quizzes, assessments, and feedback workflows that give students faster, clearer results.",
+      },
+      {
+        icon: BrainCircuit,
+        title: "Research & Study Assistants",
+        description:
+          "Use AI research and study assistants to support your own learning and your students' inquiry.",
+      },
+      {
+        icon: Zap,
+        title: "Prompt Engineering for Educators",
+        description:
+          "Write prompts that produce classroom-ready resources, from explanations to practice questions.",
+      },
+      {
+        icon: MessageCircle,
+        title: "Academic Integrity & AI Ethics",
+        description:
+          "Understand academic integrity, plagiarism, and ethical AI use so your classroom stays trustworthy.",
+      },
+    ],
+  },
+  {
+    icon: BarChart3,
+    name: "AI for Business",
+    subtitle: "From Zero to Business Ready",
+    price: "10000 EGP",
+    color: "text-emerald-400",
+    bgColor: "bg-emerald-500/8",
+    modules: [
+      {
+        icon: BrainCircuit,
+        title: "AI Strategy & Business Models",
+        description:
+          "Choose the right AI strategy for your business — use cases, models, and a roadmap that fits your goals.",
+      },
+      {
+        icon: Bot,
+        title: "Workflow Automation & AI Agents",
+        description:
+          "Automate repetitive workflows and build simple AI agents that reduce manual work.",
+      },
+      {
+        icon: BarChart3,
+        title: "Data Analysis & Decision Making",
+        description:
+          "Turn data into clearer decisions with AI-assisted analysis and reporting.",
+      },
+      {
+        icon: Zap,
+        title: "AI for Marketing & Sales",
+        description:
+          "Use AI for campaigns, content, and sales outreach that reach the right audience.",
+      },
+      {
+        icon: FolderKanban,
+        title: "Prompt Engineering for Teams",
+        description:
+          "Apply prompt engineering across a team so outputs stay consistent and useful.",
+      },
+      {
+        icon: BriefcaseBusiness,
+        title: "Client & Project Management",
+        description:
+          "Manage clients and projects with AI-supported planning, communication, and delivery.",
+      },
+    ],
+  },
+  {
+    icon: Briefcase,
+    name: "Business Readiness Track",
+    subtitle: "Corporate Preparation",
+    price: "",
+    color: "text-imc-red",
+    bgColor: "bg-imc-red/8",
+    modules: [
+      {
+        icon: MessageCircle,
+        title: "Professional Communication",
+        description:
+          "Communicate clearly and confidently with colleagues, clients, and stakeholders in everyday workplace situations.",
+      },
+      {
+        icon: UserCheck,
+        title: "Workplace Etiquette & Culture",
+        description:
+          "Understand workplace norms, culture, and etiquette so you can collaborate from day one.",
+      },
+      {
+        icon: BookOpen,
+        title: "Email & Report Writing",
+        description:
+          "Write professional emails and reports that are clear, concise, and ready to send.",
+      },
+      {
+        icon: CalendarDays,
+        title: "Meeting Facilitation",
+        description:
+          "Facilitate meetings with structure, agenda, and follow-up that keep everyone aligned.",
+      },
+      {
+        icon: Handshake,
+        title: "Stakeholder Management Basics",
+        description:
+          "Work effectively with stakeholders by understanding their needs, expectations, and communication styles.",
+      },
+    ],
+  },
 ];
 
 const featuredCourse = {
@@ -90,7 +272,7 @@ const featuredCourse = {
   status: "Enrolling Now",
   statusColor: "bg-emerald-500/10 text-emerald-400 ring-1 ring-emerald-500/20",
   description:
-    "Master AI tools and build a freelance career from scratch. A practical, hands-on program that takes you from fundamentals to paid work — designed for students, graduates, career changers, and professionals ready to leverage AI for business.",
+    "Learn how to use AI to build your career and start freelancing professionally. A practical, hands-on program that takes you from fundamentals to paid work — designed for students, graduates, career changers, and professionals ready to leverage AI for business.",
   features: [
     "7 modules: freelancing to project management",
     "15 hours total — 3 hours per session",
@@ -104,36 +286,116 @@ const featuredCourse = {
   href: REGISTRATION_URL,
   external: true,
   price: "8000 EGP",
-  image: "/ai_for_freelance.webp",
+  image: "/ai_for_freelance_course.webp",
   imageAlt: "AI for Freelance – From Zero to Freelance Ready course poster",
   instructor: "Mohamed Talaat",
   instructorPosition: "AI & Business Strategist",
 };
 
+// All additional programs shown in the catalog grid (images + descriptions
+// taken from the official course posters).
 const courses = [
   {
-    icon: Briefcase,
-    name: "Business Readiness Track",
-    tagline: "Corporate Preparation",
-    status: "Available",
+    icon: Bot,
+    name: "AI for You",
+    subtitle: "Your Personal AI Companion",
+    status: "Enrolling Now",
     statusColor:
       "bg-emerald-500/10 text-emerald-400 ring-1 ring-emerald-500/20",
     description:
-      "Structured learning path covering workplace fundamentals, professional communication, and corporate culture navigation.",
-    features: [
-      "Professional communication",
-      "Workplace etiquette & culture",
-      "Email & report writing",
-      "Meeting facilitation",
-      "Stakeholder management basics",
+      "Discover everyday AI tools to save time, boost creativity, and simplify daily life.",
+    topics: [
+      "Daily Productivity & Time Management",
+      "Smart Writing & Email Assistance",
+      "Creative Content & Image Generation",
+      "Prompt Engineering for Everyday Life",
+      "Building Your Personal AI Workflow",
+      "Personal Finance & Planning with AI",
     ],
+    price: "12000 EGP",
+    color: "text-imc-gold",
+    bgColor: "bg-imc-gold/8",
+    cta: "Register Now",
+    href: REGISTRATION_URL,
+    external: true,
+    image: "/ai_for_you_course.webp",
+    imageAlt: "AI for You – Your Personal AI Companion course poster",
+  },
+  {
+    icon: GraduationCap,
+    name: "AI for Education",
+    subtitle: "Smart Learning & Teaching",
+    status: "Enrolling Now",
+    statusColor:
+      "bg-emerald-500/10 text-emerald-400 ring-1 ring-emerald-500/20",
+    description:
+      "Master AI tools to transform teaching, research, and student learning outcomes.",
+    topics: [
+      "AI in Modern Classrooms",
+      "Smart Lesson Planning & Content",
+      "Interactive Assessments & Quizzes",
+      "Research & Study Assistants",
+      "Prompt Engineering for Educators",
+      "Academic Integrity & AI Ethics",
+    ],
+    price: "8000 EGP",
     color: "text-imc-red",
     bgColor: "bg-imc-red/8",
-    borderColor: "hover:border-imc-red/20",
-    cta: "Get Notified",
-    href: "/contact",
+    cta: "Register Now",
+    href: REGISTRATION_URL,
+    external: true,
+    image: "/ai_for_education_course.webp",
+    imageAlt: "AI for Education – Smart Learning & Teaching course poster",
+  },
+  {
+    icon: BarChart3,
+    name: "AI for Business",
+    subtitle: "From Zero to Business Ready",
+    status: "Enrolling Now",
+    statusColor:
+      "bg-emerald-500/10 text-emerald-400 ring-1 ring-emerald-500/20",
+    description:
+      "Learn how to use AI to automate workflows, boost productivity, and grow your business.",
+    topics: [
+      "AI Strategy & Business Models",
+      "Workflow Automation & AI Agents",
+      "Data Analysis & Decision Making",
+      "AI for Marketing & Sales",
+      "Prompt Engineering for Teams",
+      "Client & Project Management",
+    ],
+    price: "10000 EGP",
+    color: "text-emerald-400",
+    bgColor: "bg-emerald-500/8",
+    cta: "Register Now",
+    href: REGISTRATION_URL,
+    external: true,
+    image: "/ai_for_business_course.webp",
+    imageAlt: "AI for Business – From Zero to Business Ready course poster",
   },
 ];
+
+// Additional program presented in its own section (no course image).
+const businessReadinessCourse = {
+  icon: Briefcase,
+  name: "Business Readiness Track",
+  subtitle: "Corporate Preparation",
+  status: "Available",
+  statusColor: "bg-emerald-500/10 text-emerald-400 ring-1 ring-emerald-500/20",
+  description:
+    "Structured learning path covering workplace fundamentals, professional communication, and corporate culture navigation.",
+  topics: [
+    "Professional communication",
+    "Workplace etiquette & culture",
+    "Email & report writing",
+    "Meeting facilitation",
+    "Stakeholder management basics",
+  ],
+  color: "text-imc-red",
+  cta: "Get Notified",
+  href: "/contact",
+  external: false,
+};
 
 const learningApproach = [
   {
@@ -161,6 +423,74 @@ const learningApproach = [
       "Courses are designed and delivered by practitioners with real corporate experience — not purely academic instructors.",
   },
 ];
+
+function CourseCard({
+  course,
+  index,
+}: {
+  course: (typeof courses)[number];
+  index: number;
+}) {
+  return (
+    <div
+      className={`reveal delay-${Math.min((index + 1) * 100, 400)} group relative flex flex-col overflow-hidden rounded-xl border border-white/[0.06] bg-dark-800/50 backdrop-blur-sm transition-all duration-300 hover:border-white/[0.12] hover-lift`}
+    >
+      <div className="relative aspect-square w-full overflow-hidden bg-dark-900/60">
+        <img
+          src={course.image}
+          alt={course.imageAlt}
+          className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-dark-800/70 to-transparent" />
+      </div>
+      <div className="flex flex-1 flex-col p-6 sm:p-8">
+        <div className="flex flex-wrap items-center gap-3">
+          <span
+            className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold ${course.statusColor}`}
+          >
+            {course.status}
+          </span>
+          {course.price && (
+            <span className="inline-flex items-center rounded-full bg-imc-gold/10 px-2.5 py-0.5 text-xs font-semibold text-imc-gold ring-1 ring-imc-gold/20">
+              {course.price}
+            </span>
+          )}
+        </div>
+        <h3 className="mt-4 text-2xl font-bold text-white">{course.name}</h3>
+        <p className={`mt-1 text-sm font-medium ${course.color}`}>
+          {course.subtitle}
+        </p>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+          {course.description}
+        </p>
+        <ul className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+          {course.topics.map((topic) => (
+            <li
+              key={topic}
+              className="flex items-center gap-2 text-sm text-muted-foreground"
+            >
+              <span
+                className={`h-1.5 w-1.5 shrink-0 rounded-full ${course.color.replace("text-", "bg-")}`}
+              />
+              {topic}
+            </li>
+          ))}
+        </ul>
+        <div className="mt-auto pt-6">
+          <a
+            href={course.href}
+            target={course.external ? "_blank" : undefined}
+            rel={course.external ? "noopener noreferrer" : undefined}
+            className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-imc-red px-6 text-sm font-semibold text-white transition-all hover:bg-imc-red-dark glow-red"
+          >
+            {course.cta}
+            <ArrowRight className="h-4 w-4" />
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export function AcademyContent() {
   const sectionRef = useScrollReveal<HTMLElement>();
@@ -192,7 +522,8 @@ export function AcademyContent() {
               <strong className="text-foreground">
                 AI for Freelance – From Zero to Freelance Ready
               </strong>{" "}
-              — plus the Business Readiness Track for corporate preparation.
+              — plus AI for You, AI for Education, AI for Business, and the
+              Business Readiness Track.
             </p>
             <div className="reveal delay-300 mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
@@ -242,14 +573,16 @@ export function AcademyContent() {
             </p>
             <div className="reveal group relative overflow-hidden rounded-xl border border-imc-red/20 bg-dark-800/60 backdrop-blur-sm">
               <div className="grid grid-cols-1 lg:grid-cols-5">
-                <div className="relative lg:col-span-2 overflow-hidden bg-dark-900/60">
-                  <img
-                    src={featuredCourse.image}
-                    alt={featuredCourse.imageAlt}
-                    width={1200}
-                    height={800}
-                    className="h-full w-full object-cover transition-transform duration-500 ease-out hover:scale-[1.02] group-hover:scale-[1.02]"
-                  />
+                <div className="relative lg:col-span-2 aspect-square self-start overflow-hidden bg-dark-900/60">
+                  <div className="absolute inset-2 sm:inset-3">
+                    <img
+                      src={featuredCourse.image}
+                      alt={featuredCourse.imageAlt}
+                      width={1600}
+                      height={1600}
+                      className="h-full w-full object-cover transition-transform duration-500 ease-out hover:scale-[1.02] group-hover:scale-[1.02]"
+                    />
+                  </div>
                   <div className="absolute inset-0 bg-gradient-to-r from-transparent to-dark-800/40 lg:bg-gradient-to-l" />
                 </div>
                 <div className="lg:col-span-3 p-6 sm:p-8 lg:p-10">
@@ -311,81 +644,101 @@ export function AcademyContent() {
             </div>
           </div>
 
-          {/* Other Courses */}
+          {/* All Courses */}
           <div className="mt-12">
             <h3 className="reveal text-lg font-bold text-white mb-6">
-              Additional Programs
+              Explore All Courses
             </h3>
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-              {courses.map((course, i) => {
-                const Icon = course.icon;
-                return (
-                  <div
-                    key={course.name}
-                    className={`reveal delay-${Math.min((i + 1) * 100, 400)} group relative flex flex-col overflow-hidden rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-white/[0.12] hover-lift sm:p-8`}
+              {courses.map((course, i) => (
+                <CourseCard key={course.name} course={course} index={i} />
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Additional Course */}
+      <section
+        id="additional-courses"
+        aria-label="Additional course"
+        className="scroll-mt-20 bg-dark-900/70 py-20 sm:py-28"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="reveal text-xs font-semibold uppercase tracking-[0.2em] text-imc-red">
+              Additional Course
+            </p>
+            <h2 className="reveal delay-100 mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              A focused path to{" "}
+              <span className="text-gradient-red">workplace readiness</span>
+            </h2>
+            <p className="reveal delay-200 mt-4 text-base leading-relaxed text-muted-foreground">
+              The Business Readiness Track is a corporate preparation course for
+              professionals who want to communicate, collaborate, and navigate
+              the workplace with confidence.
+            </p>
+          </div>
+
+          <div className="reveal delay-100 mx-auto mt-12 max-w-4xl">
+            <div className="group relative rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-red/20 hover-lift sm:p-8">
+              <div className="flex flex-wrap items-center gap-3">
+                <span
+                  className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold ${businessReadinessCourse.statusColor}`}
+                >
+                  {businessReadinessCourse.status}
+                </span>
+              </div>
+
+              <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-start">
+                <div className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-imc-red/8 ring-1 ring-white/[0.06]">
+                  <Briefcase className="h-6 w-6 text-imc-red" />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-white">
+                    {businessReadinessCourse.name}
+                  </h3>
+                  <p
+                    className={`mt-1 text-sm font-medium ${businessReadinessCourse.color}`}
                   >
-                    <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
-                      <div
-                        className={`inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl ${course.bgColor} ring-1 ring-white/[0.06]`}
-                      >
-                        <Icon className={`h-6 w-6 ${course.color}`} />
-                      </div>
-                      <div className="flex-1">
-                        <div className="flex flex-wrap items-center gap-3">
-                          <h3 className="text-xl font-bold text-white">
-                            {course.name}
-                          </h3>
-                          <span
-                            className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold ${course.statusColor}`}
-                          >
-                            {course.status}
-                          </span>
-                        </div>
-                        <p
-                          className={`mt-0.5 text-sm font-medium ${course.color}`}
-                        >
-                          {course.tagline}
-                        </p>
-                        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                          {course.description}
-                        </p>
-                      </div>
-                    </div>
-                    <ul className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                      {course.features.map((f) => (
-                        <li
-                          key={f}
-                          className="flex items-center gap-2 text-sm text-muted-foreground"
-                        >
-                          <span
-                            className={`h-1.5 w-1.5 shrink-0 rounded-full ${course.color.replace("text-", "bg-")}`}
-                          />
-                          {f}
-                        </li>
-                      ))}
-                    </ul>
-                    <div className="mt-6 border-t border-white/[0.06] pt-5">
-                      <div className="flex flex-col gap-3 sm:flex-row sm:items-start">
-                        <a
-                          href={course.href}
-                          className={`inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-white/[0.1] bg-transparent px-4 text-sm font-medium text-foreground transition-all duration-200 hover:bg-white/[0.06] hover:gap-2.5 sm:h-9`}
-                          aria-label="Get notified about new courses"
-                        >
-                          {course.cta}
-                          <ArrowRight className="h-3.5 w-3.5" />
-                        </a>
-                        <a
-                          href="/assessment"
-                          className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-imc-red px-4 text-sm font-semibold text-white transition-all duration-200 hover:bg-imc-red-dark glow-red sm:h-9"
-                          aria-label="Take the free business readiness assessment"
-                        >
-                          Free Assessment
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
+                    {businessReadinessCourse.subtitle}
+                  </p>
+                </div>
+              </div>
+
+              <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+                {businessReadinessCourse.description}
+              </p>
+
+              <ul className="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                {businessReadinessCourse.topics.map((topic) => (
+                  <li
+                    key={topic}
+                    className="flex items-center gap-2 text-sm text-muted-foreground"
+                  >
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-imc-red" />
+                    {topic}
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-8">
+                <a
+                  href={businessReadinessCourse.href}
+                  target={
+                    businessReadinessCourse.external ? "_blank" : undefined
+                  }
+                  rel={
+                    businessReadinessCourse.external
+                      ? "noopener noreferrer"
+                      : undefined
+                  }
+                  className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-imc-red px-6 text-sm font-semibold text-white transition-all hover:bg-imc-red-dark glow-red"
+                >
+                  {businessReadinessCourse.cta}
+                  <ArrowRight className="h-4 w-4" />
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -394,7 +747,7 @@ export function AcademyContent() {
       {/* Course Roadmap */}
       <section
         id="roadmap"
-        aria-label="AI for Freelance course roadmap"
+        aria-label="Course roadmap"
         className="scroll-mt-20 bg-dark-950/70 py-20 sm:py-28"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -404,91 +757,84 @@ export function AcademyContent() {
             </p>
             <h2 className="reveal delay-100 mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
               Your path to{" "}
-              <span className="text-gradient-red">freelance readiness</span>
+              <span className="text-gradient-red">career readiness</span>
             </h2>
             <p className="reveal delay-200 mt-4 text-base leading-relaxed text-muted-foreground">
-              Seven focused modules that take you from understanding freelancing
-              to managing real client projects.
+              Every program follows a focused sequence of modules — from
+              foundational skills to real-world application. Below you will find
+              the module path for each course, so you can see exactly what you
+              will learn before you register.
             </p>
           </div>
 
-          <div className="mt-16 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {roadmapModules.map((mod, i) => {
-              const Icon = mod.icon;
+          <div className="mt-16 space-y-16">
+            {courseRoadmaps.map((course) => {
+              const Icon = course.icon;
               return (
-                <div
-                  key={mod.title}
-                  className={`reveal delay-${Math.min((i + 1) * 100, 500)} group relative rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-red/20 hover-lift`}
-                >
-                  <div className="flex items-center gap-3">
-                    <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-imc-red/8 ring-1 ring-white/[0.06]">
-                      <Icon className="h-5 w-5 text-imc-red" />
+                <div key={course.name}>
+                  <div className="flex flex-wrap items-center gap-4">
+                    <div
+                      className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg ${course.bgColor} ring-1 ring-white/[0.06]`}
+                    >
+                      <Icon className={`h-5 w-5 ${course.color}`} />
                     </div>
-                    <span className="text-xs font-bold text-imc-red/40">
-                      Module {i + 1}
-                    </span>
+                    <div>
+                      <h3 className="text-xl font-bold text-white">
+                        {course.name}
+                      </h3>
+                      <p className={`text-sm font-medium ${course.color}`}>
+                        {course.subtitle}
+                      </p>
+                    </div>
+                    {course.price && (
+                      <span className="inline-flex items-center rounded-full bg-imc-gold/10 px-2.5 py-0.5 text-xs font-semibold text-imc-gold ring-1 ring-imc-gold/20">
+                        {course.price}
+                      </span>
+                    )}
                   </div>
-                  <h3 className="mt-4 text-base font-bold text-white">
-                    {mod.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    {mod.description}
-                  </p>
+
+                  <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    {course.modules.map((mod, i) => {
+                      const ModuleIcon = mod.icon;
+                      return (
+                        <div
+                          key={mod.title}
+                          className={`reveal delay-${Math.min((i + 1) * 100, 500)} group relative rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 backdrop-blur-sm transition-all duration-300 hover:border-imc-red/20 hover-lift`}
+                        >
+                          <div className="flex items-center gap-3">
+                            <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/[0.04] ring-1 ring-white/[0.06]">
+                              <ModuleIcon
+                                className={`h-5 w-5 ${course.color}`}
+                              />
+                            </div>
+                            <span className="text-xs font-bold text-imc-red/40">
+                              Module {i + 1}
+                            </span>
+                          </div>
+                          <h4 className="mt-4 text-base font-bold text-white">
+                            {mod.title}
+                          </h4>
+                          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                            {mod.description}
+                          </p>
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
               );
             })}
           </div>
 
-          {/* Highlights */}
-          <div className="mt-12 rounded-xl border border-imc-gold/15 bg-imc-gold/[0.03] p-6 sm:p-8">
-            <h3 className="text-center text-sm font-semibold uppercase tracking-[0.15em] text-imc-gold">
-              What You&apos;ll Gain
-            </h3>
-            <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-              {highlights.map((h, i) => {
-                const Icon = h.icon;
-                return (
-                  <div
-                    key={h.label}
-                    className={`reveal delay-${Math.min((i + 1) * 100, 500)} flex flex-col items-center gap-2 text-center`}
-                  >
-                    <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-imc-gold/10 ring-1 ring-imc-gold/20">
-                      <Icon className="h-5 w-5 text-imc-gold" />
-                    </div>
-                    <span className="text-xs font-medium text-foreground">
-                      {h.label}
-                    </span>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Course Statistics */}
-          <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
-            <div className="reveal-left rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
-              <div className="text-3xl font-bold text-imc-red">15 Hours</div>
-              <p className="mt-1 text-sm text-muted-foreground">Total</p>
-            </div>
-            <div className="reveal delay-100 rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
-              <div className="text-3xl font-bold text-imc-red">3 Hours</div>
-              <p className="mt-1 text-sm text-muted-foreground">Per Session</p>
-            </div>
-            <div className="reveal delay-200 rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
-              <div className="text-3xl font-bold text-imc-red">5 Days</div>
-              <p className="mt-1 text-sm text-muted-foreground">Total</p>
-            </div>
-          </div>
-
           {/* Register CTA */}
-          <div className="mt-12 text-center">
+          <div className="mt-16 text-center">
             <a
               href={REGISTRATION_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-imc-red px-8 text-sm font-semibold text-white transition-all hover:bg-imc-red-dark glow-red"
             >
-              Register Now — 8000 EGP
+              Register for any course
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>
@@ -630,27 +976,35 @@ export function AcademyContent() {
             {[
               {
                 q: "What is IMC Academy?",
-                a: "IMC Academy is our Corporate & Business Training hub — home to our flagship program AI for Freelance – From Zero to Freelance Ready, plus the Business Readiness Track for corporate preparation.",
+                a: "IMC Academy is our Corporate & Business Training hub — home to our flagship program AI for Freelance – From Zero to Freelance Ready, plus AI for You, AI for Education, AI for Business, and the Business Readiness Track for corporate preparation.",
               },
               {
                 q: "What courses are available?",
-                a: "Our flagship program AI for Freelance – From Zero to Freelance Ready is currently enrolling. The Business Readiness Track is also available for corporate preparation.",
+                a: "We offer AI for Freelance – From Zero to Freelance Ready (8000 EGP), AI for You (12000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track. All are delivered online through our platform.",
               },
               {
                 q: "How are IMC Academy courses delivered?",
-                a: "All courses are delivered online through our platform. Self-paced learning tracks are accessible on any device.",
+                a: "All courses are delivered online through our platform. Self-paced learning tracks are accessible on any device. Corporate training programs can be delivered as facilitated virtual workshops or blended learning experiences.",
               },
               {
                 q: "How much does the AI for Freelance course cost?",
                 a: "The AI for Freelance – From Zero to Freelance Ready program is 8000 EGP, covering the full training from fundamentals to freelance readiness.",
               },
               {
-                q: "How do I get support?",
-                a: "For general inquiries, reach out via the Contact Us page or email training.advisor@imc-hub.com.",
+                q: "How much do the other courses cost?",
+                a: "AI for You is 12000 EGP, AI for Education is 8000 EGP, and AI for Business is 10000 EGP. Each program includes its full curriculum and practical exercises.",
               },
               {
-                q: "Who is the AI for Freelance course for?",
-                a: "The course is designed for students, graduates, career changers, freelancers, and professionals interested in leveraging AI for business and building a freelance career.",
+                q: "Who are these courses for?",
+                a: "The courses are designed for students, graduates, career changers, freelancers, educators, and professionals interested in leveraging AI for business, teaching, or everyday productivity.",
+              },
+              {
+                q: "How do I register for a course?",
+                a: "Click Register Now on any course card to open the enrollment form. For general inquiries or the Business Readiness Track, reach out via the Contact Us page or email training.advisor@imc-hub.com.",
+              },
+              {
+                q: "How do I get support?",
+                a: "For general inquiries, reach out via the Contact Us page or email training.advisor@imc-hub.com.",
               },
             ].map((item, i) => (
               <div

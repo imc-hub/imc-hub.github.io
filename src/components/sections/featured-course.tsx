@@ -35,7 +35,7 @@ export function FeaturedCourseSection() {
           <div className="grid grid-cols-1 lg:grid-cols-5">
             <div className="relative lg:col-span-2 overflow-hidden bg-dark-900/60">
               <img
-                src="/ai_for_freelance.webp"
+                src="/ai_for_freelance_course.webp"
                 alt="AI for Freelance – From Zero to Freelance Ready course poster"
                 width={1600}
                 height={1600}
