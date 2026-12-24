@@ -112,7 +112,7 @@ export function FeaturedCourseSection() {
         {/* Course Statistics */}
         <div className="reveal delay-400 mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
           <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
-            <div className="text-3xl font-bold text-imc-red">15 Hours</div>
+            <div className="text-3xl font-bold text-imc-red">12 Hours</div>
             <p className="mt-1 text-sm text-muted-foreground">Total</p>
           </div>
           <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
@@ -120,7 +120,7 @@ export function FeaturedCourseSection() {
             <p className="mt-1 text-sm text-muted-foreground">Per Session</p>
           </div>
           <div className="rounded-xl border border-white/[0.06] bg-dark-800/50 p-6 sm:p-8 text-center">
-            <div className="text-3xl font-bold text-imc-red">5 Days</div>
+            <div className="text-3xl font-bold text-imc-red">4 Days</div>
             <p className="mt-1 text-sm text-muted-foreground">Total</p>
           </div>
         </div>
