@@ -266,31 +266,31 @@ const courseRoadmaps = [
 ];
 
 const featuredCourse = {
-  icon: BrainCircuit,
-  name: "AI for Freelance",
-  subtitle: "From Zero to Freelance Ready",
-  tagline: "AI & Business Strategist-Led Training",
+  icon: BarChart3,
+  name: "AI for Business",
+  subtitle: "From Zero to Business Ready",
+  tagline: "AI Strategy & Business Models",
   status: "Enrolling Now",
   statusColor: "bg-emerald-500/10 text-emerald-400 ring-1 ring-emerald-500/20",
   description:
-    "Learn how to use AI to build your career and start freelancing professionally. A practical, hands-on program that takes you from fundamentals to paid work — designed for students, graduates, career changers, and professionals ready to leverage AI for business.",
+    "Learn how to use AI to automate workflows, boost productivity, and grow your business. A practical program covering AI strategy, automation, data-driven decisions, marketing, sales, and client management — designed for teams and business owners ready to put AI to work.",
   features: [
-    "7 modules: freelancing to project management",
-    "15 hours total — 3 hours per session",
-    "5-day course duration",
-    "Instructor: Mohamed Talaat — AI & Business Strategist",
+    "AI Strategy & Business Models",
+    "Workflow Automation & AI Agents",
+    "Data Analysis & Decision Making",
+    "AI for Marketing & Sales",
+    "Prompt Engineering for Teams",
+    "Client & Project Management",
   ],
-  color: "text-imc-red",
-  bgColor: "bg-imc-red/8",
-  borderColor: "hover:border-imc-red/20",
+  color: "text-emerald-400",
+  bgColor: "bg-emerald-500/8",
+  borderColor: "hover:border-emerald-400/20",
   cta: "Register Now",
   href: REGISTRATION_URL,
   external: true,
-  price: "8000 EGP",
-  image: "/ai_for_freelance_course.webp",
-  imageAlt: "AI for Freelance – From Zero to Freelance Ready course poster",
-  instructor: "Mohamed Talaat",
-  instructorPosition: "AI & Business Strategist",
+  price: "10000 EGP",
+  image: "/ai_for_business_course.webp",
+  imageAlt: "AI for Business – From Zero to Business Ready course poster",
 };
 
 // All additional programs shown in the catalog grid (images + descriptions
@@ -349,30 +349,31 @@ const courses = [
     imageAlt: "AI for Education – Smart Learning & Teaching course poster",
   },
   {
-    icon: BarChart3,
-    name: "AI for Business",
-    subtitle: "From Zero to Business Ready",
+    icon: BrainCircuit,
+    name: "AI for Freelance",
+    subtitle: "From Zero to Freelance Ready",
     status: "Enrolling Now",
     statusColor:
       "bg-emerald-500/10 text-emerald-400 ring-1 ring-emerald-500/20",
     description:
-      "Learn how to use AI to automate workflows, boost productivity, and grow your business.",
+      "Learn how to use AI to build your career and start freelancing professionally. A practical, hands-on program that takes you from fundamentals to paid work — designed for students, graduates, career changers, and professionals ready to leverage AI for business.",
     topics: [
-      "AI Strategy & Business Models",
-      "Workflow Automation & AI Agents",
-      "Data Analysis & Decision Making",
-      "AI for Marketing & Sales",
-      "Prompt Engineering for Teams",
-      "Client & Project Management",
+      "Understanding Freelancing",
+      "Local & International Platforms",
+      "Professional LinkedIn Profile",
+      "Prompt Engineering",
+      "AI Agents",
+      "Communication & Negotiation Skills",
+      "Project Management Fundamentals",
     ],
-    price: "10000 EGP",
-    color: "text-emerald-400",
-    bgColor: "bg-emerald-500/8",
+    price: "8000 EGP",
+    color: "text-imc-red",
+    bgColor: "bg-imc-red/8",
     cta: "Register Now",
     href: REGISTRATION_URL,
     external: true,
-    image: "/ai_for_business_course.webp",
-    imageAlt: "AI for Business – From Zero to Business Ready course poster",
+    image: "/ai_for_freelance_course.webp",
+    imageAlt: "AI for Freelance – From Zero to Freelance Ready course poster",
   },
 ];
 
@@ -603,16 +604,6 @@ export function AcademyContent() {
                   <p className="mt-1 text-sm font-medium text-imc-red">
                     {featuredCourse.subtitle}
                   </p>
-                  <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground">
-                    <span>
-                      Instructor:{" "}
-                      <strong className="text-foreground">
-                        {featuredCourse.instructor}
-                      </strong>
-                    </span>
-                    <span className="text-muted-foreground/50">·</span>
-                    <span>{featuredCourse.instructorPosition}</span>
-                  </div>
                   <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
                     {featuredCourse.description}
                   </p>

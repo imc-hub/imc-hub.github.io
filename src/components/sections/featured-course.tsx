@@ -23,7 +23,7 @@ export function FeaturedCourseSection() {
           </p>
           <h2 className="reveal delay-100 mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Our flagship:{" "}
-            <span className="text-gradient-red">AI for Freelance</span>
+            <span className="text-gradient-red">AI for Business</span>
           </h2>
           <p className="reveal delay-200 mt-4 text-base leading-relaxed text-muted-foreground">
             IMC&apos;s primary active training program — from zero to freelance
@@ -35,8 +35,8 @@ export function FeaturedCourseSection() {
           <div className="grid grid-cols-1 lg:grid-cols-5">
             <div className="relative lg:col-span-2 overflow-hidden bg-dark-900/60">
               <img
-                src="/ai_for_freelance_course.webp"
-                alt="AI for Freelance – From Zero to Freelance Ready course poster"
+                src="/ai_for_business_course.webp"
+                alt="AI for Business – From Zero to Business Ready course poster"
                 width={1600}
                 height={1600}
                 className="h-full w-full object-cover transition-transform duration-500 ease-out hover:scale-[1.02] group-hover:scale-[1.02]"
@@ -49,40 +49,34 @@ export function FeaturedCourseSection() {
                   Enrolling Now
                 </span>
                 <span className="inline-flex items-center rounded-full bg-imc-gold/10 px-2.5 py-0.5 text-xs font-semibold text-imc-gold ring-1 ring-imc-gold/20">
-                  8000 EGP
+                  10000 EGP
                 </span>
               </div>
               <h3 className="mt-4 text-2xl font-bold text-white sm:text-3xl">
-                AI for Freelance
+                AI for Business
               </h3>
-              <p className="mt-1 text-sm font-medium text-imc-red">
-                From Zero to Freelance Ready
+              <p className="mt-1 text-sm font-medium text-emerald-400">
+                From Zero to Business Ready
               </p>
-              <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground">
-                <span>
-                  Instructor:{" "}
-                  <strong className="text-foreground">Mohamed Talaat</strong>
-                </span>
-                <span className="text-muted-foreground/50">·</span>
-                <span>AI &amp; Business Strategist</span>
-              </div>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                Master AI tools and build a freelance career from scratch.
-                Designed for students, graduates, career changers, and
-                professionals ready to leverage AI for business.
+                Learn how to use AI to automate workflows, boost productivity,
+                and grow your business — from strategy and automation to
+                marketing, sales, and client management.
               </p>
               <ul className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {[
-                  "7 modules: freelancing to project management",
-                  "15 hours total — 3 hours per session",
-                  "5-day course duration",
-                  "Instructor: Mohamed Talaat — AI & Business Strategist",
+                  "AI Strategy & Business Models",
+                  "Workflow Automation & AI Agents",
+                  "Data Analysis & Decision Making",
+                  "AI for Marketing & Sales",
+                  "Prompt Engineering for Teams",
+                  "Client & Project Management",
                 ].map((f) => (
                   <li
                     key={f}
                     className="flex items-center gap-2 text-sm text-muted-foreground"
                   >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-imc-red" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
                     {f}
                   </li>
                 ))}
