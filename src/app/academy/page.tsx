@@ -15,7 +15,7 @@ const faqItems = [
   {
     question: "What courses are available?",
     answer:
-      "We offer AI for Freelance — From Zero to Freelance Ready (8000 EGP), AI for You (12000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track for corporate preparation.",
+      "We offer AI for Freelance — From Zero to Freelance Ready (8000 EGP), AI for You (15000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track for corporate preparation.",
   },
   {
     question: "How are IMC Academy courses delivered?",
@@ -30,7 +30,7 @@ const faqItems = [
   {
     question: "How much do the other courses cost?",
     answer:
-      "AI for You is 12000 EGP, AI for Education is 8000 EGP, and AI for Business is 10000 EGP. Each program includes its full curriculum and practical exercises.",
+      "AI for You is 15000 EGP, AI for Education is 8000 EGP, and AI for Business is 10000 EGP. Each program includes its full curriculum and practical exercises.",
   },
   {
     question: "Who are these courses for?",
@@ -52,7 +52,7 @@ const faqItems = [
 export const metadata: Metadata = {
   title: "IMC Academy — Corporate & Business Training",
   description:
-    "IMC Academy is our Corporate & Business Training hub — AI for Freelance (8000 EGP), AI for You (12000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track.",
+    "IMC Academy is our Corporate & Business Training hub — AI for Freelance (8000 EGP), AI for You (15000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track.",
   alternates: {
     canonical: "/academy",
   },
@@ -86,7 +86,7 @@ export default function AcademyPage() {
     <PageLayout>
       <WebPageStructuredData
         title="IMC Academy — Corporate & Business Training"
-        description="AI for Freelance (8000 EGP), AI for You (12000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track."
+        description="AI for Freelance (8000 EGP), AI for You (15000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track."
         url="https://imc-hub.github.io/academy"
         breadcrumb={[
           { name: "Home", item: "https://imc-hub.github.io/" },

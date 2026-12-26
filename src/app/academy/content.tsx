@@ -89,7 +89,7 @@ const courseRoadmaps = [
     icon: Bot,
     name: "AI for You",
     subtitle: "Your Personal AI Companion",
-    price: "12000 EGP",
+    price: "15000 EGP",
     color: "text-imc-gold",
     bgColor: "bg-imc-gold/8",
     modules: [
@@ -313,7 +313,7 @@ const courses = [
       "Building Your Personal AI Workflow",
       "Personal Finance & Planning with AI",
     ],
-    price: "12000 EGP",
+    price: "15000 EGP",
     color: "text-imc-gold",
     bgColor: "bg-imc-gold/8",
     cta: "Register Now",
@@ -991,7 +991,7 @@ export function AcademyContent() {
               },
               {
                 q: "What courses are available?",
-                a: "We offer AI for Freelance – From Zero to Freelance Ready (8000 EGP), AI for You (12000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track. All are delivered online through our platform.",
+                a: "We offer AI for Freelance – From Zero to Freelance Ready (8000 EGP), AI for You (15000 EGP), AI for Education (8000 EGP), AI for Business (10000 EGP), and the Business Readiness Track. All are delivered online through our platform.",
               },
               {
                 q: "How are IMC Academy courses delivered?",
@@ -1003,7 +1003,7 @@ export function AcademyContent() {
               },
               {
                 q: "How much do the other courses cost?",
-                a: "AI for You is 12000 EGP, AI for Education is 8000 EGP, and AI for Business is 10000 EGP. Each program includes its full curriculum and practical exercises.",
+                a: "AI for You is 15000 EGP, AI for Education is 8000 EGP, and AI for Business is 10000 EGP. Each program includes its full curriculum and practical exercises.",
               },
               {
                 q: "Who are these courses for?",
